@@ -1,46 +1,46 @@
 {
-  "score": 0.5485,
+  "score": 0.5748,
   "label": "Bullish",
   "confidence": "medium",
-  "article_count": 6,
+  "article_count": 8,
   "top_headlines": [
     {
-      "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
-      "source": "newsBTC",
-      "sentiment": 0.967,
-      "label": "Bullish",
-      "url": "https://www.newsbtc.com/news/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/"
-    },
-    {
-      "title": "Oura Ring 5 Smart Ring Black Friday Deals at Best Buy for $100 off, from $299 + free shipping",
-      "source": "Dealnews.com",
-      "sentiment": 0.962,
-      "label": "Bullish",
-      "url": "https://www.dealnews.com/Oura-Ring-5-Smart-Ring-Black-Friday-Deals-at-Best-Buy-for-100-off-from-299-free-shipping/22436954.html"
-    },
-    {
-      "title": "What is Gold ETF-to-jewellery bridge buying strategy? Should you opt for it amid falling gold prices? Experts explain",
+      "title": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes",
       "source": "Livemint",
-      "sentiment": 0.433,
+      "sentiment": 0.896,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/what-is-gold-etf-to-jewellery-bridge-buying-strategy-should-you-opt-for-it-amid-falling-gold-prices-experts-explain-11795771887395.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-nifty-50-etf-which-investment-has-delivered-higher-returns-over-1-3-5-years-check-top-performing-schemes-11795854701255.html"
     },
     {
-      "title": "Bluey's Quest for The Gold Pen (Nintendo Switch) $19.93 + Free Shipping w/ Walmart+ or on $35+",
-      "source": "Slickdeals.net",
-      "sentiment": 0.765,
+      "title": "Gold prices near $3,650: US jobs data and inflation may decide whether bullion\u2019s rebound can last through early December",
+      "source": "Livemint",
+      "sentiment": 0.768,
       "label": "Bullish",
-      "url": "https://slickdeals.net/f/20414757-bluey-s-quest-for-the-gold-pen-nintendo-switch-19-93-free-shipping-w-walmart-or-on-35"
+      "url": "https://www.livemint.com/money/personal-finance/gold-prices-near-3-650-us-jobs-data-and-inflation-may-decide-whether-bullion-s-rebound-can-last-through-early-december-11795858042985.html"
     },
     {
-      "title": "Beat Michigan! Put ball in Jeremiah Smith's hand to send him out with 'gold pants' | Opinion",
-      "source": "Yahoo Entertainment",
-      "sentiment": 0.718,
+      "title": "India crowned champions at inaugural BIMSTEC U23 Athletics Meet",
+      "source": "The Times of India",
+      "sentiment": 0.926,
       "label": "Bullish",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f93e7baa-3780-4aa5-a6ef-05d9e71788c3"
+      "url": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/india-crowned-champions-at-inaugural-bimstec-u23-athletics-meet/articleshow/136243037.cms"
+    },
+    {
+      "title": "Amid gold prices crashing and rebounding, should you buy ornaments or coins? What jewellers rarely tell buyers - Details",
+      "source": "Livemint",
+      "sentiment": 0.469,
+      "label": "Bullish",
+      "url": "https://www.livemint.com/money/amid-gold-prices-crashing-and-rebounding-should-you-buy-ornaments-or-coins-what-jewellers-rarely-tell-buyers-details-11795859238650.html"
+    },
+    {
+      "title": "Rnruo 14\" Pentium Gold 6500Y Laptop for $246 + free shipping",
+      "source": "Dealnews.com",
+      "sentiment": 0.612,
+      "label": "Bullish",
+      "url": "https://www.dealnews.com/products/Rnruo/Rnruo-14-Pentium-Gold-6500-Y-Laptop/565366.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-11-28T10:42:30.175078",
-  "date": "2026-11-28"
+  "fetched_at": "2026-11-29T10:46:27.244743",
+  "date": "2026-11-29"
 }

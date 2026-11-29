@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-11-28T10:42:34.631031Z",
+  "updated_at": "2026-11-29T10:46:32.843317Z",
   "pipeline": "healthy",
-  "total_predictions_logged": 1556,
-  "public_history_rows": 231,
+  "total_predictions_logged": 1563,
+  "public_history_rows": 232,
   "rolling_metrics": {
     "last_7": {
-      "avg_mape": 1.375,
+      "avg_mape": 1.283,
       "direction_accuracy": 28.6,
       "count": 7
     },
     "last_30": {
-      "avg_mape": 1.392,
-      "direction_accuracy": 33.3,
+      "avg_mape": 1.41,
+      "direction_accuracy": 36.7,
       "count": 30
     }
   },
   "horizon_metrics": {
     "D1": {
-      "avg_mape": 1.392,
-      "direction_accuracy": 33.3,
+      "avg_mape": 1.41,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D2": {
-      "avg_mape": 2.358,
-      "direction_accuracy": 33.3,
+      "avg_mape": 2.407,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D3": {
-      "avg_mape": 2.838,
-      "direction_accuracy": 33.3,
+      "avg_mape": 2.928,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D4": {
-      "avg_mape": 3.403,
-      "direction_accuracy": 33.3,
+      "avg_mape": 3.411,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D5": {
-      "avg_mape": 3.992,
-      "direction_accuracy": 33.3,
+      "avg_mape": 4.004,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D6": {
-      "avg_mape": 4.409,
-      "direction_accuracy": 33.3,
+      "avg_mape": 4.538,
+      "direction_accuracy": 36.7,
       "count": 30
     },
     "D7": {
-      "avg_mape": 4.852,
-      "direction_accuracy": 33.3,
+      "avg_mape": 4.926,
+      "direction_accuracy": 36.7,
       "count": 30
     }
   },
   "drift": {
     "drift_detected": true,
     "message": "D1 direction 28.6% < 45.0%",
-    "avg_mape": 1.375,
+    "avg_mape": 1.283,
     "dir_accuracy": 28.6,
     "window": 7,
     "retrain_recommended": true
@@ -63,7 +63,7 @@
   "insights": [
     {
       "type": "weekly_horizon",
-      "message": "Best recent horizon D1 at 1.39% MAPE; worst D7 at 4.85% MAPE.",
+      "message": "Best recent horizon D1 at 1.41% MAPE; worst D7 at 4.93% MAPE.",
       "action": "Keep public copy focused on realized daily logs while retaining horizon analytics internally."
     },
     {
@@ -74,24 +74,12 @@
   ],
   "pending_batches": 8,
   "next_prediction": {
-    "generated_at": "2026-11-28T10:42:34.603803",
-    "generated_on": "2026-11-28",
+    "generated_at": "2026-11-29T10:46:32.805636",
+    "generated_on": "2026-11-29",
     "base_verified_date": "2026-11-27",
     "calendar_horizons": [
       {
         "horizon": "D1",
-        "target_date": "2026-11-29",
-        "usd": 3668.5,
-        "usd_inr": 92.99,
-        "price_24k_per_gram": 11974.53,
-        "price_22k_per_gram": 10976.66,
-        "price_24k_per_10g": 119745.33,
-        "price_22k_per_10g": 109766.56,
-        "trend": "stable",
-        "market_status": "market_closed"
-      },
-      {
-        "horizon": "D2",
         "target_date": "2026-11-30",
         "usd": 3670.04,
         "usd_inr": 92.99,
@@ -103,7 +91,7 @@
         "market_status": "forecast"
       },
       {
-        "horizon": "D3",
+        "horizon": "D2",
         "target_date": "2026-12-01",
         "usd": 3671.58,
         "usd_inr": 92.99,
@@ -115,7 +103,7 @@
         "market_status": "forecast"
       },
       {
-        "horizon": "D4",
+        "horizon": "D3",
         "target_date": "2026-12-02",
         "usd": 3673.12,
         "usd_inr": 92.99,
@@ -127,7 +115,7 @@
         "market_status": "forecast"
       },
       {
-        "horizon": "D5",
+        "horizon": "D4",
         "target_date": "2026-12-03",
         "usd": 3674.66,
         "usd_inr": 92.99,
@@ -139,7 +127,7 @@
         "market_status": "forecast"
       },
       {
-        "horizon": "D6",
+        "horizon": "D5",
         "target_date": "2026-12-04",
         "usd": 3676.2,
         "usd_inr": 92.99,
@@ -151,8 +139,20 @@
         "market_status": "forecast"
       },
       {
-        "horizon": "D7",
+        "horizon": "D6",
         "target_date": "2026-12-05",
+        "usd": 3676.2,
+        "usd_inr": 92.99,
+        "price_24k_per_gram": 11999.66,
+        "price_22k_per_gram": 10999.68,
+        "price_24k_per_10g": 119996.56,
+        "price_22k_per_10g": 109996.85,
+        "trend": "stable",
+        "market_status": "market_closed"
+      },
+      {
+        "horizon": "D7",
+        "target_date": "2026-12-06",
         "usd": 3676.2,
         "usd_inr": 92.99,
         "price_24k_per_gram": 11999.66,
