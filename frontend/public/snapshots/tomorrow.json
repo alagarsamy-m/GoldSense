@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:15:05.967284Z",
+  "generated_at": "2026-11-30T12:00:01.295512Z",
   "prediction_date": "2026-12-01",
   "target_date": "2026-12-01",
   "target_type": "calendar_close",
@@ -7,23 +7,23 @@
   "market_closed": false,
   "last_data_date": "2026-11-30",
   "last_actual_usd": 3684.1,
-  "reference_live_usd": 3682.7,
-  "reference_as_of": "2026-11-30T09:15:07.236168Z",
+  "reference_live_usd": 3683.0,
+  "reference_as_of": "2026-11-30T12:00:03.316166Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3684.31,
-  "usd_inr_rate": 92.39,
+  "tomorrow_usd": 3684.61,
+  "usd_inr_rate": 92.32,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.044,
   "direction_delta_usd": 1.61,
   "pct_change": 0.044,
-  "tomorrow_price_24k_per_gram": 11948.54,
-  "tomorrow_price_22k_per_gram": 10952.83,
-  "tomorrow_price_24k_per_10g": 119485.39,
-  "tomorrow_price_22k_per_10g": 109528.28,
+  "tomorrow_price_24k_per_gram": 11940.46,
+  "tomorrow_price_22k_per_gram": 10945.42,
+  "tomorrow_price_24k_per_10g": 119404.59,
+  "tomorrow_price_22k_per_10g": 109454.21,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,64 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3641.78,
-    "upper_usd": 3768.5,
-    "lower_24k_per_gram": 11810.62,
-    "upper_24k_per_gram": 12221.56,
-    "lower_22k_per_gram": 10826.4,
-    "upper_22k_per_gram": 11203.1,
+    "lower_usd": 3642.08,
+    "upper_usd": 3768.8,
+    "lower_24k_per_gram": 11802.63,
+    "upper_24k_per_gram": 12213.3,
+    "lower_22k_per_gram": 10819.08,
+    "upper_22k_per_gram": 11195.52,
     "interval_pct": 3.44
   },
   "direction_confidence": 50.8,
-  "as_of": "2026-11-30T09:15:07.236168Z",
+  "as_of": "2026-11-30T12:00:03.316166Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.2786,
-    "label": "Bullish",
+    "score": -0.1139,
+    "label": "Bearish",
     "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 8,
+    "article_count": 9,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels",
-        "source": "Livemint",
-        "sentiment": 0.813,
-        "label": "Bullish",
-        "url": "https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html"
-      },
-      {
-        "title": "Marc Marquez sports special livery for final MotoGP race of his career",
-        "source": "Yahoo Entertainment",
-        "sentiment": 0.856,
-        "label": "Bullish",
-        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_73fc9642-0778-4c61-afe6-b452dbc981d7"
-      },
-      {
-        "title": "Marc Marquez to race golden Ducati on MotoGP farewell",
-        "source": "Yahoo Entertainment",
-        "sentiment": 0.557,
-        "label": "Bullish",
-        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e396995e-8fea-44ed-a58e-1dc1441b28a8"
-      },
-      {
-        "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers\u2014Check Tanishq, Malabar, Kalyan, Joyalukkas",
-        "source": "Livemint",
-        "sentiment": 0.202,
-        "label": "Bullish",
-        "url": "https://www.livemint.com/money/gold-prices-today-29-november-compare-24k-22k-18k-rates-across-jewellers-check-tanishq-malabar-kalyan-joyalukkas-11795940120164.html"
-      },
-      {
-        "title": "The woman who came for a ritual made off with the four-lakh necklace.",
-        "source": "Gossiplankanews.com",
-        "sentiment": -0.318,
+        "title": "A Boom in Gold Is Making Poor People Sick - The New York Times",
+        "source": "Slashdot.org",
+        "sentiment": -0.859,
         "label": "Bearish",
-        "url": "https://english.gossiplankanews.com/2026/11/the-woman-who-came-for-ritual-made-off.html"
+        "url": "https://slashdot.org/firehose.pl?op=view&id=186905359"
+      },
+      {
+        "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+        "source": "Biztoc.com",
+        "sentiment": -0.848,
+        "label": "Bearish",
+        "url": "https://biztoc.com/x/910af5d8de521721"
+      },
+      {
+        "title": "Shokz Cyber Monday Deals at Amazon: Up to 40% off + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "sentiment": 0.823,
+        "label": "Bullish",
+        "url": "https://www.dealnews.com/Shokz-Cyber-Monday-Deals-at-Amazon-Up-to-40-off-free-shipping-w-Prime/22446720.html"
+      },
+      {
+        "title": "10 Sunday Reads",
+        "source": "Biztoc.com",
+        "sentiment": -0.807,
+        "label": "Bearish",
+        "url": "https://biztoc.com/x/a7cfb39601f0e391"
+      },
+      {
+        "title": "YouTube Gold: Kager, Kinston & Kash, Oh My!",
+        "source": "Duke Basketball Report",
+        "sentiment": 0.556,
+        "label": "Bullish",
+        "url": "https://www.dukebasketballreport.com/recruiting/98008/youtube-gold-kager-kinston-kash-oh-my"
       }
     ],
-    "fetched_at": "2026-11-30T09:14:17.956076"
+    "fetched_at": "2026-11-30T11:59:56.530269"
   },
   "model_info": {
     "trained_at": "2026-11-30T09:15:05.579718Z",
