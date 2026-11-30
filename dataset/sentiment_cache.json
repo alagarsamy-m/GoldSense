@@ -1,46 +1,46 @@
 {
-  "score": 0.5748,
+  "score": 0.2786,
   "label": "Bullish",
   "confidence": "medium",
   "article_count": 8,
   "top_headlines": [
     {
-      "title": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes",
+      "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels",
       "source": "Livemint",
-      "sentiment": 0.896,
+      "sentiment": 0.813,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-etf-vs-nifty-50-etf-which-investment-has-delivered-higher-returns-over-1-3-5-years-check-top-performing-schemes-11795854701255.html"
+      "url": "https://www.livemint.com/money/gold-prices-gain-short-term-what-experts-feel-about-move-towards-4500-levels-silver-rates-fed-rate-hike-oil-cost-markets-11795934019483.html"
     },
     {
-      "title": "Gold prices near $3,650: US jobs data and inflation may decide whether bullion\u2019s rebound can last through early December",
+      "title": "Marc Marquez sports special livery for final MotoGP race of his career",
+      "source": "Yahoo Entertainment",
+      "sentiment": 0.856,
+      "label": "Bullish",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_73fc9642-0778-4c61-afe6-b452dbc981d7"
+    },
+    {
+      "title": "Marc Marquez to race golden Ducati on MotoGP farewell",
+      "source": "Yahoo Entertainment",
+      "sentiment": 0.557,
+      "label": "Bullish",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e396995e-8fea-44ed-a58e-1dc1441b28a8"
+    },
+    {
+      "title": "Gold prices today, 29 November: Compare 24K, 22K, 18K rates across jewellers\u2014Check Tanishq, Malabar, Kalyan, Joyalukkas",
       "source": "Livemint",
-      "sentiment": 0.768,
+      "sentiment": 0.202,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-prices-near-3-650-us-jobs-data-and-inflation-may-decide-whether-bullion-s-rebound-can-last-through-early-december-11795858042985.html"
+      "url": "https://www.livemint.com/money/gold-prices-today-29-november-compare-24k-22k-18k-rates-across-jewellers-check-tanishq-malabar-kalyan-joyalukkas-11795940120164.html"
     },
     {
-      "title": "India crowned champions at inaugural BIMSTEC U23 Athletics Meet",
-      "source": "The Times of India",
-      "sentiment": 0.926,
-      "label": "Bullish",
-      "url": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/india-crowned-champions-at-inaugural-bimstec-u23-athletics-meet/articleshow/136243037.cms"
-    },
-    {
-      "title": "Amid gold prices crashing and rebounding, should you buy ornaments or coins? What jewellers rarely tell buyers - Details",
-      "source": "Livemint",
-      "sentiment": 0.469,
-      "label": "Bullish",
-      "url": "https://www.livemint.com/money/amid-gold-prices-crashing-and-rebounding-should-you-buy-ornaments-or-coins-what-jewellers-rarely-tell-buyers-details-11795859238650.html"
-    },
-    {
-      "title": "Rnruo 14\" Pentium Gold 6500Y Laptop for $246 + free shipping",
-      "source": "Dealnews.com",
-      "sentiment": 0.612,
-      "label": "Bullish",
-      "url": "https://www.dealnews.com/products/Rnruo/Rnruo-14-Pentium-Gold-6500-Y-Laptop/565366.html"
+      "title": "The woman who came for a ritual made off with the four-lakh necklace.",
+      "source": "Gossiplankanews.com",
+      "sentiment": -0.318,
+      "label": "Bearish",
+      "url": "https://english.gossiplankanews.com/2026/11/the-woman-who-came-for-ritual-made-off.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-11-29T10:46:27.244743",
-  "date": "2026-11-29"
+  "fetched_at": "2026-11-30T09:14:17.956076",
+  "date": "2026-11-30"
 }
