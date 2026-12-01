@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-30T12:00:01.295512Z",
-  "prediction_date": "2026-12-01",
-  "target_date": "2026-12-01",
+  "generated_at": "2026-12-01T19:41:00.892771Z",
+  "prediction_date": "2026-12-03",
+  "target_date": "2026-12-03",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": false,
-  "last_data_date": "2026-11-30",
-  "last_actual_usd": 3684.1,
-  "reference_live_usd": 3683.0,
-  "reference_as_of": "2026-11-30T12:00:03.316166Z",
+  "last_data_date": "2026-12-01",
+  "last_actual_usd": 3636.1,
+  "reference_live_usd": 3636.1,
+  "reference_as_of": "2026-12-01T19:41:02.463109Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3684.61,
-  "usd_inr_rate": 92.32,
+  "tomorrow_usd": 3639.28,
+  "usd_inr_rate": 92.49,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.044,
-  "direction_delta_usd": 1.61,
-  "pct_change": 0.044,
-  "tomorrow_price_24k_per_gram": 11940.46,
-  "tomorrow_price_22k_per_gram": 10945.42,
-  "tomorrow_price_24k_per_10g": 119404.59,
-  "tomorrow_price_22k_per_10g": 109454.21,
+  "direction_delta_pct": 0.087,
+  "direction_delta_usd": 3.18,
+  "pct_change": 0.087,
+  "tomorrow_price_24k_per_gram": 11815.27,
+  "tomorrow_price_22k_per_gram": 10830.67,
+  "tomorrow_price_24k_per_10g": 118152.74,
+  "tomorrow_price_22k_per_10g": 108306.68,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,43 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3642.08,
-    "upper_usd": 3768.8,
-    "lower_24k_per_gram": 11802.63,
-    "upper_24k_per_gram": 12213.3,
-    "lower_22k_per_gram": 10819.08,
-    "upper_22k_per_gram": 11195.52,
-    "interval_pct": 3.44
+    "lower_usd": 3577.1,
+    "upper_usd": 3707.08,
+    "lower_24k_per_gram": 11613.42,
+    "upper_24k_per_gram": 12035.42,
+    "lower_22k_per_gram": 10645.63,
+    "upper_22k_per_gram": 11032.47,
+    "interval_pct": 3.57
   },
-  "direction_confidence": 50.8,
-  "as_of": "2026-11-30T12:00:03.316166Z",
+  "direction_confidence": 53.8,
+  "as_of": "2026-12-01T19:41:02.463109Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": -0.1139,
-    "label": "Bearish",
-    "confidence": "medium",
+    "score": 0.2093,
+    "label": "Bullish",
+    "confidence": "low",
     "signal": "Neutral",
-    "article_count": 9,
+    "article_count": 2,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "A Boom in Gold Is Making Poor People Sick - The New York Times",
-        "source": "Slashdot.org",
-        "sentiment": -0.859,
-        "label": "Bearish",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186905359"
-      },
-      {
-        "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
-        "source": "Biztoc.com",
-        "sentiment": -0.848,
-        "label": "Bearish",
-        "url": "https://biztoc.com/x/910af5d8de521721"
-      },
-      {
-        "title": "Shokz Cyber Monday Deals at Amazon: Up to 40% off + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "sentiment": 0.823,
+        "title": "Kylie Masse leads Canada into world short-course swimming championships",
+        "source": "CBC News",
+        "sentiment": 0.859,
         "label": "Bullish",
-        "url": "https://www.dealnews.com/Shokz-Cyber-Monday-Deals-at-Amazon-Up-to-40-off-free-shipping-w-Prime/22446720.html"
+        "url": "https://www.cbc.ca/sports/olympics/summer/kylie-masse-canada-world-short-course-swimming-championships-beijing-9.7442162"
       },
       {
-        "title": "10 Sunday Reads",
-        "source": "Biztoc.com",
-        "sentiment": -0.807,
+        "title": "US Olympic icon Brandon Slay revisits German doping scandal, gives up on Cowboys and previews LA28 wrestling",
+        "source": "Fox News",
+        "sentiment": -0.44,
         "label": "Bearish",
-        "url": "https://biztoc.com/x/a7cfb39601f0e391"
-      },
-      {
-        "title": "YouTube Gold: Kager, Kinston & Kash, Oh My!",
-        "source": "Duke Basketball Report",
-        "sentiment": 0.556,
-        "label": "Bullish",
-        "url": "https://www.dukebasketballreport.com/recruiting/98008/youtube-gold-kager-kinston-kash-oh-my"
+        "url": "https://www.foxnews.com/outkick-sports/us-olympic-icon-brandon-slay-revisits-german-doping-scandal-gives-up-cowboys-previews-la28-wrestling"
       }
     ],
-    "fetched_at": "2026-11-30T11:59:56.530269"
+    "fetched_at": "2026-12-01T19:40:55.223318"
   },
   "model_info": {
     "trained_at": "2026-11-30T09:15:05.579718Z",
