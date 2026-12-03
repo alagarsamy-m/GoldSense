@@ -1,25 +1,18 @@
 {
-  "score": 0.2093,
-  "label": "Bullish",
+  "score": -0.7506,
+  "label": "Bearish",
   "confidence": "low",
-  "article_count": 2,
+  "article_count": 1,
   "top_headlines": [
     {
-      "title": "Kylie Masse leads Canada into world short-course swimming championships",
-      "source": "CBC News",
-      "sentiment": 0.859,
-      "label": "Bullish",
-      "url": "https://www.cbc.ca/sports/olympics/summer/kylie-masse-canada-world-short-course-swimming-championships-beijing-9.7442162"
-    },
-    {
-      "title": "US Olympic icon Brandon Slay revisits German doping scandal, gives up on Cowboys and previews LA28 wrestling",
-      "source": "Fox News",
-      "sentiment": -0.44,
+      "title": "A flurry of lenders' auction ads as gold slumps, stress mounts",
+      "source": "Livemint",
+      "sentiment": -0.751,
       "label": "Bearish",
-      "url": "https://www.foxnews.com/outkick-sports/us-olympic-icon-brandon-slay-revisits-german-doping-scandal-gives-up-cowboys-previews-la28-wrestling"
+      "url": "https://www.livemint.com/industry/banking/banks-and-nbfcs-flood-newspapers-with-gold-auction-notices-as-prices-slip-and-stress-mounts-11796133081162.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-01T19:40:55.223318",
-  "date": "2026-12-02"
+  "fetched_at": "2026-12-03T00:48:13.353808",
+  "date": "2026-12-03"
 }
