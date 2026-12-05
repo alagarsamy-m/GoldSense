@@ -1,39 +1,46 @@
 {
-  "score": 0.4339,
+  "score": 0.092,
   "label": "Bullish",
-  "confidence": "low",
-  "article_count": 4,
+  "confidence": "medium",
+  "article_count": 6,
   "top_headlines": [
     {
-      "title": "Gold eases after rally as focus shifts to US payrolls report",
-      "source": "Economictimes.com",
-      "sentiment": 0.649,
+      "title": "Beyond the River 2017 1080p AMZN WEB-DL H264-BiOMA",
+      "source": "Rlsbb.cc",
+      "sentiment": 0.976,
       "label": "Bullish",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms"
+      "url": "https://post.rlsbb.cc/beyond-the-river-2017-1080p-amzn-web-dl-h264-bioma/"
     },
     {
-      "title": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
-      "source": "Livemint",
-      "sentiment": 0.908,
+      "title": "Metro 2039 goes gold and gets 18 minutes of gameplay",
+      "source": "Notebookcheck.net",
+      "sentiment": -0.691,
+      "label": "Bearish",
+      "url": "https://www.notebookcheck.net/Metro-2039-goes-gold-and-gets-18-minutes-of-gameplay.1467218.0.html"
+    },
+    {
+      "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing",
+      "source": "Fortune",
+      "sentiment": -0.296,
+      "label": "Bearish",
+      "url": "https://fortune.com/2026/12/04/gold-fed-rate-hike-cycles-history-investors/"
+    },
+    {
+      "title": "Timex unveils another new ultra-slim 6.1 mm watch with a minimalist design, blue dial",
+      "source": "Notebookcheck.net",
+      "sentiment": 0.296,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html"
+      "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-6-1-mm-watch-with-a-minimalist-design-blue-dial.1467206.0.html"
     },
     {
-      "title": "In Photos: Prajanchai Prepares To Defend ONE Muay Thai Gold At The Inner Circle 43",
-      "source": "Onefc.com",
-      "sentiment": 0.0,
-      "label": "Neutral",
-      "url": "https://www.onefc.com/features/in-photos-prajanchai-prepares-to-defend-one-muay-thai-gold-at-the-inner-circle-43/"
-    },
-    {
-      "title": "Magzter Gold Annual Digital Magazine & Newspaper Subscription for $75 + digital delivery",
-      "source": "Dealnews.com",
-      "sentiment": 0.0,
-      "label": "Neutral",
-      "url": "https://www.dealnews.com/Magzter-Gold-Annual-Digital-Magazine-Newspaper-Subscription-for-75-digital-delivery/22459589.html"
+      "title": "Timex unveils another new ultra-slim sapphire-equipped watch with a minimalist blue dial",
+      "source": "Notebookcheck.net",
+      "sentiment": 0.296,
+      "label": "Bullish",
+      "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-sapphire-equipped-watch-with-a-minimalist-blue-dial.1467206.0.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-04T03:25:06.738677",
-  "date": "2026-12-04"
+  "fetched_at": "2026-12-05T10:59:20.125249",
+  "date": "2026-12-05"
 }

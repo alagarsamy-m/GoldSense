@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T03:25:12.826963Z",
+  "generated_at": "2026-12-05T10:59:26.297598Z",
   "today": {
-    "generated_at": "2026-12-04T03:25:12.826963Z",
-    "date": "2026-12-04",
+    "generated_at": "2026-12-05T10:59:26.297598Z",
+    "date": "2026-12-05",
     "reference_mode": "live_last",
     "quote_label": "Live last available price",
     "quote_note": "This is the latest live or delayed market quote, not the official open or final close.",
-    "live_usd": 3725.7,
-    "usd_inr_rate": 92.874,
+    "live_usd": 3783.3,
+    "usd_inr_rate": 92.98,
     "verified_date": "2026-12-04",
-    "as_of": "2026-12-04T03:25:15.653278Z",
+    "as_of": "2026-12-05T10:59:28.786736Z",
     "source": "yfinance",
     "market_status": "live",
     "is_live": true,
     "location": "Mumbai",
-    "base_per_gram": 11124.81,
-    "price_24k_per_gram": 12146.07,
-    "price_22k_per_gram": 11133.9,
-    "price_24k_per_10g": 121460.72,
-    "price_22k_per_10g": 111339.0,
+    "base_per_gram": 11309.7,
+    "price_24k_per_gram": 12347.93,
+    "price_22k_per_gram": 11318.94,
+    "price_24k_per_10g": 123479.3,
+    "price_22k_per_10g": 113189.36,
     "pricing_formula": {
       "base_formula": "(USD_per_oz * USDINR) / 31.1035",
       "customs_duty_pct": 6.0,
@@ -28,31 +28,31 @@
     }
   },
   "tomorrow": {
-    "generated_at": "2026-12-04T03:25:12.826963Z",
-    "prediction_date": "2026-12-05",
-    "target_date": "2026-12-05",
+    "generated_at": "2026-12-05T10:59:26.297598Z",
+    "prediction_date": "2026-12-06",
+    "target_date": "2026-12-06",
     "target_type": "calendar_close",
     "reference_mode": "live_last",
     "market_closed": true,
     "last_data_date": "2026-12-04",
-    "last_actual_usd": 3725.7,
-    "reference_live_usd": 3725.7,
-    "reference_as_of": "2026-12-04T03:25:14.667473Z",
+    "last_actual_usd": 3783.3,
+    "reference_live_usd": 3783.3,
+    "reference_as_of": "2026-12-05T10:59:27.971001Z",
     "reference_source": "yfinance",
     "reference_market_status": "live",
     "reference_is_live": true,
     "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-    "tomorrow_usd": 3725.7,
-    "usd_inr_rate": 92.874,
+    "tomorrow_usd": 3783.3,
+    "usd_inr_rate": 92.98,
     "trend": "stable",
     "direction_vs_today": "stable",
     "direction_delta_pct": 0.0,
     "direction_delta_usd": 0.0,
     "pct_change": 0.0,
-    "tomorrow_price_24k_per_gram": 12146.07,
-    "tomorrow_price_22k_per_gram": 11133.9,
-    "tomorrow_price_24k_per_10g": 121460.72,
-    "tomorrow_price_22k_per_10g": 111339.0,
+    "tomorrow_price_24k_per_gram": 12347.93,
+    "tomorrow_price_22k_per_gram": 11318.94,
+    "tomorrow_price_24k_per_10g": 123479.3,
+    "tomorrow_price_22k_per_10g": 113189.36,
     "tomorrow_pricing_formula": {
       "base_formula": "(USD_per_oz * USDINR) / 31.1035",
       "customs_duty_pct": 6.0,
@@ -60,48 +60,55 @@
       "mumbai_premium_pct": 0.0,
       "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
     },
-    "as_of": "2026-12-04T03:25:14.667473Z",
+    "as_of": "2026-12-05T10:59:27.971001Z",
     "source": "model_forecast",
     "market_status": "market_closed",
     "is_live": false,
     "sentiment": {
-      "score": 0.4339,
+      "score": 0.092,
       "label": "Bullish",
-      "confidence": "low",
+      "confidence": "medium",
       "signal": "Neutral",
-      "article_count": 4,
+      "article_count": 6,
       "source": "newsapi",
       "top_headlines": [
         {
-          "title": "Gold eases after rally as focus shifts to US payrolls report",
-          "source": "Economictimes.com",
-          "sentiment": 0.649,
+          "title": "Beyond the River 2017 1080p AMZN WEB-DL H264-BiOMA",
+          "source": "Rlsbb.cc",
+          "sentiment": 0.976,
           "label": "Bullish",
-          "url": "https://m.economictimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms"
+          "url": "https://post.rlsbb.cc/beyond-the-river-2017-1080p-amzn-web-dl-h264-bioma/"
         },
         {
-          "title": "Quant Mutual Fund picks silver in November, points to bottoming out of precious metal prices in Q4 2026: Check details",
-          "source": "Livemint",
-          "sentiment": 0.908,
+          "title": "Metro 2039 goes gold and gets 18 minutes of gameplay",
+          "source": "Notebookcheck.net",
+          "sentiment": -0.691,
+          "label": "Bearish",
+          "url": "https://www.notebookcheck.net/Metro-2039-goes-gold-and-gets-18-minutes-of-gameplay.1467218.0.html"
+        },
+        {
+          "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing",
+          "source": "Fortune",
+          "sentiment": -0.296,
+          "label": "Bearish",
+          "url": "https://fortune.com/2026/12/04/gold-fed-rate-hike-cycles-history-investors/"
+        },
+        {
+          "title": "Timex unveils another new ultra-slim 6.1 mm watch with a minimalist design, blue dial",
+          "source": "Notebookcheck.net",
+          "sentiment": 0.296,
           "label": "Bullish",
-          "url": "https://www.livemint.com/money/personal-finance/quant-mutual-fund-picks-silver-in-november-points-to-bottoming-out-of-precious-metal-prices-in-q4-2026-check-details-11796258814899.html"
+          "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-6-1-mm-watch-with-a-minimalist-design-blue-dial.1467206.0.html"
         },
         {
-          "title": "In Photos: Prajanchai Prepares To Defend ONE Muay Thai Gold At The Inner Circle 43",
-          "source": "Onefc.com",
-          "sentiment": 0.0,
-          "label": "Neutral",
-          "url": "https://www.onefc.com/features/in-photos-prajanchai-prepares-to-defend-one-muay-thai-gold-at-the-inner-circle-43/"
-        },
-        {
-          "title": "Magzter Gold Annual Digital Magazine & Newspaper Subscription for $75 + digital delivery",
-          "source": "Dealnews.com",
-          "sentiment": 0.0,
-          "label": "Neutral",
-          "url": "https://www.dealnews.com/Magzter-Gold-Annual-Digital-Magazine-Newspaper-Subscription-for-75-digital-delivery/22459589.html"
+          "title": "Timex unveils another new ultra-slim sapphire-equipped watch with a minimalist blue dial",
+          "source": "Notebookcheck.net",
+          "sentiment": 0.296,
+          "label": "Bullish",
+          "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-sapphire-equipped-watch-with-a-minimalist-blue-dial.1467206.0.html"
         }
       ],
-      "fetched_at": "2026-12-04T03:25:06.738677"
+      "fetched_at": "2026-12-05T10:59:20.125249"
     },
     "model_info": {
       "trained_at": "2026-11-30T09:15:05.579718Z",
@@ -119,7 +126,7 @@
     }
   },
   "week": {
-    "generated_at": "2026-12-04T03:25:12.826963Z",
+    "generated_at": "2026-12-05T10:59:26.297598Z",
     "forecast": [
       {
         "date": "2026-11-30",
@@ -143,11 +150,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "down",
-        "direction_delta_pct": -1.122,
-        "direction_delta_usd": -41.8
+        "direction_delta_pct": -2.622,
+        "direction_delta_usd": -99.2
       },
       {
         "date": "2026-12-01",
@@ -171,11 +178,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "down",
-        "direction_delta_pct": -2.41,
-        "direction_delta_usd": -89.8
+        "direction_delta_pct": -3.891,
+        "direction_delta_usd": -147.2
       },
       {
         "date": "2026-12-02",
@@ -184,14 +191,14 @@
         "status": "forecast",
         "market_status": "forecast",
         "is_trading_day": true,
-        "usd": 3725.7,
+        "usd": 3783.3,
         "usd_inr_rate": 92.874,
         "location": "Mumbai",
-        "base_per_gram": 11124.81,
-        "price_24k_per_gram": 12146.07,
-        "price_22k_per_gram": 11133.9,
-        "price_24k_per_10g": 121460.72,
-        "price_22k_per_10g": 111339.0,
+        "base_per_gram": 11296.81,
+        "price_24k_per_gram": 12333.85,
+        "price_22k_per_gram": 11306.03,
+        "price_24k_per_10g": 123338.53,
+        "price_22k_per_10g": 113060.32,
         "pricing_formula": {
           "base_formula": "(USD_per_oz * USDINR) / 31.1035",
           "customs_duty_pct": 6.0,
@@ -199,11 +206,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "stable",
-        "direction_delta_pct": -0.005,
-        "direction_delta_usd": -0.2
+        "direction_delta_pct": 0.0,
+        "direction_delta_usd": 0.0
       },
       {
         "date": "2026-12-03",
@@ -227,11 +234,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "down",
-        "direction_delta_pct": -1.535,
-        "direction_delta_usd": -57.2
+        "direction_delta_pct": -3.029,
+        "direction_delta_usd": -114.6
       },
       {
         "date": "2026-12-04",
@@ -240,14 +247,14 @@
         "status": "actual",
         "market_status": "actual",
         "is_trading_day": true,
-        "usd": 3725.7,
+        "usd": 3783.3,
         "usd_inr_rate": 92.874,
         "location": "Mumbai",
-        "base_per_gram": 11124.81,
-        "price_24k_per_gram": 12146.07,
-        "price_22k_per_gram": 11133.9,
-        "price_24k_per_10g": 121460.72,
-        "price_22k_per_10g": 111339.0,
+        "base_per_gram": 11296.81,
+        "price_24k_per_gram": 12333.85,
+        "price_22k_per_gram": 11306.03,
+        "price_24k_per_10g": 123338.53,
+        "price_22k_per_10g": 113060.32,
         "pricing_formula": {
           "base_formula": "(USD_per_oz * USDINR) / 31.1035",
           "customs_duty_pct": 6.0,
@@ -255,11 +262,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "stable",
-        "direction_delta_pct": -0.005,
-        "direction_delta_usd": -0.2
+        "direction_delta_pct": 0.0,
+        "direction_delta_usd": 0.0
       },
       {
         "date": "2026-12-05",
@@ -268,14 +275,14 @@
         "status": "market_closed",
         "market_status": "market_closed",
         "is_trading_day": false,
-        "usd": 3725.7,
+        "usd": 3783.3,
         "usd_inr_rate": 92.874,
         "location": "Mumbai",
-        "base_per_gram": 11124.81,
-        "price_24k_per_gram": 12146.07,
-        "price_22k_per_gram": 11133.9,
-        "price_24k_per_10g": 121460.72,
-        "price_22k_per_10g": 111339.0,
+        "base_per_gram": 11296.81,
+        "price_24k_per_gram": 12333.85,
+        "price_22k_per_gram": 11306.03,
+        "price_24k_per_10g": 123338.53,
+        "price_22k_per_10g": 113060.32,
         "pricing_formula": {
           "base_formula": "(USD_per_oz * USDINR) / 31.1035",
           "customs_duty_pct": 6.0,
@@ -283,11 +290,11 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "stable",
-        "direction_delta_pct": -0.005,
-        "direction_delta_usd": -0.2
+        "direction_delta_pct": 0.0,
+        "direction_delta_usd": 0.0
       },
       {
         "date": "2026-12-06",
@@ -296,14 +303,14 @@
         "status": "market_closed",
         "market_status": "market_closed",
         "is_trading_day": false,
-        "usd": 3725.7,
+        "usd": 3783.3,
         "usd_inr_rate": 92.874,
         "location": "Mumbai",
-        "base_per_gram": 11124.81,
-        "price_24k_per_gram": 12146.07,
-        "price_22k_per_gram": 11133.9,
-        "price_24k_per_10g": 121460.72,
-        "price_22k_per_10g": 111339.0,
+        "base_per_gram": 11296.81,
+        "price_24k_per_gram": 12333.85,
+        "price_22k_per_gram": 11306.03,
+        "price_24k_per_10g": 123338.53,
+        "price_22k_per_10g": 113060.32,
         "pricing_formula": {
           "base_formula": "(USD_per_oz * USDINR) / 31.1035",
           "customs_duty_pct": 6.0,
@@ -311,17 +318,17 @@
           "mumbai_premium_pct": 0.0,
           "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
         },
-        "reference_live_usd": 3725.9,
-        "reference_live_price_24k_per_gram": 12146.72,
+        "reference_live_usd": 3783.3,
+        "reference_live_price_24k_per_gram": 12347.93,
         "direction_vs_today": "stable",
-        "direction_delta_pct": -0.005,
-        "direction_delta_usd": -0.2
+        "direction_delta_pct": 0.0,
+        "direction_delta_usd": 0.0
       }
     ],
     "market_context": {
-      "usd_per_oz": 3725.9,
-      "usd_inr_rate": 92.874,
-      "as_of": "2026-12-04T03:25:13.813561Z",
+      "usd_per_oz": 3783.3,
+      "usd_inr_rate": 92.98,
+      "as_of": "2026-12-05T10:59:27.384697Z",
       "source": "yfinance",
       "market_status": "live",
       "is_live": true,
@@ -331,6 +338,34 @@
   },
   "accuracy": {
     "preview": [
+      {
+        "prediction_date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "predicted_on": "2026-12-03",
+        "horizon": "D1",
+        "predicted_price_usd": 3673.21,
+        "actual_price_usd": 3783.3,
+        "difference": 110.09,
+        "pct_error": 2.91,
+        "predicted_price_24k_per_gram": 11987.33,
+        "actual_price_24k_per_gram": 12333.85,
+        "difference_24k_per_gram": 346.52,
+        "pct_error_24k_per_gram": 2.81,
+        "predicted_price_22k_per_gram": 10988.38,
+        "actual_price_22k_per_gram": 11306.03,
+        "difference_22k_per_gram": 317.65,
+        "pct_error_22k_per_gram": 2.81,
+        "predicted_price_24k_per_10g": 119873.28,
+        "actual_price_24k_per_10g": 123338.53,
+        "predicted_price_22k_per_10g": 109883.84,
+        "actual_price_22k_per_10g": 113060.32,
+        "direction_correct": 0,
+        "predicted_trend": "stable",
+        "actual_trend": "up",
+        "location": "India benchmark",
+        "status": "evaluated",
+        "created_at": "2026-12-05T10:59:22Z"
+      },
       {
         "prediction_date": "2026-12-03",
         "target_date": "2026-12-03",
@@ -498,37 +533,9 @@
         "location": "India benchmark",
         "status": "evaluated",
         "created_at": "2026-11-28T10:42:31Z"
-      },
-      {
-        "prediction_date": "2026-11-26",
-        "target_date": "2026-11-26",
-        "predicted_on": "2026-11-25",
-        "horizon": "D1",
-        "predicted_price_usd": 3554.29,
-        "actual_price_usd": 3587.5,
-        "difference": 33.21,
-        "pct_error": 0.926,
-        "predicted_price_24k_per_gram": 11505.67,
-        "actual_price_24k_per_gram": 11653.47,
-        "difference_24k_per_gram": 147.8,
-        "pct_error_24k_per_gram": 1.268,
-        "predicted_price_22k_per_gram": 10546.86,
-        "actual_price_22k_per_gram": 10682.35,
-        "difference_22k_per_gram": 135.49,
-        "pct_error_22k_per_gram": 1.268,
-        "predicted_price_24k_per_10g": 115056.66,
-        "actual_price_24k_per_10g": 116534.69,
-        "predicted_price_22k_per_10g": 105468.6,
-        "actual_price_22k_per_10g": 106823.47,
-        "direction_correct": 0,
-        "predicted_trend": "stable",
-        "actual_trend": "up",
-        "location": "India benchmark",
-        "status": "evaluated",
-        "created_at": "2026-11-27T11:07:37Z"
       }
     ],
-    "count": 236
+    "count": 237
   },
   "model_info": {
     "trained_at": "2026-11-30T09:15:05.579718Z",
