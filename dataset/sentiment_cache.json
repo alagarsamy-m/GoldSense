@@ -1,46 +1,46 @@
 {
-  "score": 0.092,
-  "label": "Bullish",
+  "score": -0.0144,
+  "label": "Neutral",
   "confidence": "medium",
-  "article_count": 6,
+  "article_count": 9,
   "top_headlines": [
     {
-      "title": "Beyond the River 2017 1080p AMZN WEB-DL H264-BiOMA",
-      "source": "Rlsbb.cc",
-      "sentiment": 0.976,
+      "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
+      "source": "Livemint",
+      "sentiment": 0.923,
       "label": "Bullish",
-      "url": "https://post.rlsbb.cc/beyond-the-river-2017-1080p-amzn-web-dl-h264-bioma/"
+      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html"
     },
     {
-      "title": "Metro 2039 goes gold and gets 18 minutes of gameplay",
-      "source": "Notebookcheck.net",
-      "sentiment": -0.691,
+      "title": "Armed fighters take foreign hostages at Pakistan\u2019s Barrick copper-gold mine - Al Jazeera",
+      "source": "Slashdot.org",
+      "sentiment": -0.84,
       "label": "Bearish",
-      "url": "https://www.notebookcheck.net/Metro-2039-goes-gold-and-gets-18-minutes-of-gameplay.1467218.0.html"
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186969693"
     },
     {
-      "title": "Gold rose during four of the last five Fed hiking cycles. Here\u2019s what investors are missing",
-      "source": "Fortune",
-      "sentiment": -0.296,
+      "title": "\u201cMy time will come\u201d: How Anthony Joshua has been dealing with the emotional toll of losing his two closest friends in a tragic Nigeria car crash as he prepares to face Tyson Fury",
+      "source": "The Times of India",
+      "sentiment": -0.758,
       "label": "Bearish",
-      "url": "https://fortune.com/2026/12/04/gold-fed-rate-hike-cycles-history-investors/"
+      "url": "https://timesofindia.indiatimes.com/sports/international-sports/my-time-will-come-how-anthony-joshua-has-been-dealing-with-the-emotional-toll-of-losing-his-two-closest-friends-in-a-tragic-nigeria-car-crash-as-he-prepares-to-face-tyson-fury/articleshow/136477435.cms"
     },
     {
-      "title": "Timex unveils another new ultra-slim 6.1 mm watch with a minimalist design, blue dial",
-      "source": "Notebookcheck.net",
-      "sentiment": 0.296,
-      "label": "Bullish",
-      "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-6-1-mm-watch-with-a-minimalist-design-blue-dial.1467206.0.html"
+      "title": "BofA cuts 2027 gold and silver forecasts",
+      "source": "Hurriyet Daily News",
+      "sentiment": -0.67,
+      "label": "Bearish",
+      "url": "https://www.hurriyetdailynews.com/bofa-cuts-2027-gold-and-silver-forecasts-230183"
     },
     {
-      "title": "Timex unveils another new ultra-slim sapphire-equipped watch with a minimalist blue dial",
-      "source": "Notebookcheck.net",
-      "sentiment": 0.296,
+      "title": "About 1,000 workers rescued after attack on Pakistan's largest gold and copper mine",
+      "source": "Dpa-international.com",
+      "sentiment": 0.599,
       "label": "Bullish",
-      "url": "https://www.notebookcheck.net/Timex-unveils-another-new-ultra-slim-sapphire-equipped-watch-with-a-minimalist-blue-dial.1467206.0.html"
+      "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261205-930-100177/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-05T10:59:20.125249",
-  "date": "2026-12-05"
+  "fetched_at": "2026-12-06T10:40:19.800606",
+  "date": "2026-12-06"
 }
