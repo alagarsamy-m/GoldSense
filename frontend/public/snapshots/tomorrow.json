@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:13:46.434905Z",
+  "generated_at": "2026-12-07T11:52:56.719183Z",
   "prediction_date": "2026-12-08",
   "target_date": "2026-12-08",
   "target_type": "calendar_close",
@@ -7,23 +7,23 @@
   "market_closed": false,
   "last_data_date": "2026-12-07",
   "last_actual_usd": 3818.4,
-  "reference_live_usd": 3817.2,
-  "reference_as_of": "2026-12-07T09:13:48.576752Z",
+  "reference_live_usd": 3798.1,
+  "reference_as_of": "2026-12-07T11:52:58.780862Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3818.87,
-  "usd_inr_rate": 92.7875,
+  "tomorrow_usd": 3799.76,
+  "usd_inr_rate": 92.715,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.044,
-  "direction_delta_usd": 1.67,
+  "direction_delta_usd": 1.66,
   "pct_change": 0.044,
-  "tomorrow_price_24k_per_gram": 12438.23,
-  "tomorrow_price_22k_per_gram": 11401.71,
-  "tomorrow_price_24k_per_10g": 124382.25,
-  "tomorrow_price_22k_per_10g": 114017.06,
+  "tomorrow_price_24k_per_gram": 12366.32,
+  "tomorrow_price_22k_per_gram": 11335.79,
+  "tomorrow_price_24k_per_10g": 123663.18,
+  "tomorrow_price_22k_per_10g": 113357.92,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,57 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3747.43,
-    "upper_usd": 3884.75,
-    "lower_24k_per_gram": 12205.54,
-    "upper_24k_per_gram": 12652.8,
-    "lower_22k_per_gram": 11188.41,
-    "upper_22k_per_gram": 11598.4,
-    "interval_pct": 3.6
+    "lower_usd": 3730.48,
+    "upper_usd": 3869.62,
+    "lower_24k_per_gram": 12140.82,
+    "upper_24k_per_gram": 12593.67,
+    "lower_22k_per_gram": 11129.08,
+    "upper_22k_per_gram": 11544.19,
+    "interval_pct": 3.66
   },
-  "direction_confidence": 57.7,
-  "as_of": "2026-12-07T09:13:48.576752Z",
+  "direction_confidence": 58.2,
+  "as_of": "2026-12-07T11:52:58.780862Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.1391,
+    "score": 0.0591,
     "label": "Bullish",
-    "confidence": "high",
+    "confidence": "low",
     "signal": "Neutral",
-    "article_count": 11,
+    "article_count": 4,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-        "source": "Abcnews.com",
-        "sentiment": -0.923,
+        "title": "4 Reasons Precious Metals May Have Found Their Floor",
+        "source": "Biztoc.com",
+        "sentiment": 0.71,
+        "label": "Bullish",
+        "url": "https://biztoc.com/x/eda4066c4411a61e"
+      },
+      {
+        "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
+        "source": "Slashdot.org",
+        "sentiment": -0.963,
         "label": "Bearish",
-        "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+        "url": "https://slashdot.org/firehose.pl?op=view&id=186981549"
       },
       {
-        "title": "Deadly attack on Pakistan's Reko Diq mine claims 9 lives, Canada company halts operations",
-        "source": "The Times of India",
-        "sentiment": -0.893,
+        "title": "YouTube (Tarnished) Gold: A Rumble In The Metro",
+        "source": "Duke Basketball Report",
+        "sentiment": -0.542,
         "label": "Bearish",
-        "url": "https://timesofindia.indiatimes.com/world/pakistan/deadly-attack-on-pakistans-reko-diq-mine-claims-9-lives-canada-company-halts-operations/articleshow/136495862.cms"
+        "url": "https://www.dukebasketballreport.com/national/98341/youtube-tarnished-gold-a-rumble-in-the-metro"
       },
       {
-        "title": "FIM Awards: Schlein\u2019s swagger, Sanders\u2019 gold and M\u00e1rquez\u2019s ten fingers",
-        "source": "Mcnews.com.au",
-        "sentiment": 0.886,
+        "title": "Kate Douglass finishes short course swim worlds with 8 gold medals, 9 world records",
+        "source": "Yahoo Entertainment",
+        "sentiment": 0.49,
         "label": "Bullish",
-        "url": "https://www.mcnews.com.au/2026-fim-awards-malaga-schlein-sanders-marquez/"
-      },
-      {
-        "title": "Chelsea Wiggins remains fighting for life one week after horror Lockyer Valley quadruple fatal",
-        "source": "7NEWS.com.au",
-        "sentiment": 0.878,
-        "label": "Bullish",
-        "url": "https://7news.com.au/news/qld/chelsea-wiggins-remains-fighting-for-life-one-week-after-horror-lockyer-valley-quadruple-fatal-c-23259262"
-      },
-      {
-        "title": "US rate hike fear hits gold, silver prices",
-        "source": "BusinessLine",
-        "sentiment": 0.361,
-        "label": "Bullish",
-        "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/us-rate-hike-fear-hits-gold-silver-prices/article71783399.ece"
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_476e2aa5-d74e-4f69-bb41-7502be4c3658"
       }
     ],
-    "fetched_at": "2026-12-07T09:12:24.711520"
+    "fetched_at": "2026-12-07T11:52:50.719039"
   },
   "model_info": {
     "trained_at": "2026-12-07T09:13:45.868478Z",

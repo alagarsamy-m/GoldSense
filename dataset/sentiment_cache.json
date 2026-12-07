@@ -1,46 +1,39 @@
 {
-  "score": 0.1391,
+  "score": 0.0591,
   "label": "Bullish",
-  "confidence": "high",
-  "article_count": 11,
+  "confidence": "low",
+  "article_count": 4,
   "top_headlines": [
     {
-      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
-      "source": "Abcnews.com",
-      "sentiment": -0.923,
+      "title": "4 Reasons Precious Metals May Have Found Their Floor",
+      "source": "Biztoc.com",
+      "sentiment": 0.71,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/eda4066c4411a61e"
+    },
+    {
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
+      "source": "Slashdot.org",
+      "sentiment": -0.963,
       "label": "Bearish",
-      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186981549"
     },
     {
-      "title": "Deadly attack on Pakistan's Reko Diq mine claims 9 lives, Canada company halts operations",
-      "source": "The Times of India",
-      "sentiment": -0.893,
+      "title": "YouTube (Tarnished) Gold: A Rumble In The Metro",
+      "source": "Duke Basketball Report",
+      "sentiment": -0.542,
       "label": "Bearish",
-      "url": "https://timesofindia.indiatimes.com/world/pakistan/deadly-attack-on-pakistans-reko-diq-mine-claims-9-lives-canada-company-halts-operations/articleshow/136495862.cms"
+      "url": "https://www.dukebasketballreport.com/national/98341/youtube-tarnished-gold-a-rumble-in-the-metro"
     },
     {
-      "title": "FIM Awards: Schlein\u2019s swagger, Sanders\u2019 gold and M\u00e1rquez\u2019s ten fingers",
-      "source": "Mcnews.com.au",
-      "sentiment": 0.886,
+      "title": "Kate Douglass finishes short course swim worlds with 8 gold medals, 9 world records",
+      "source": "Yahoo Entertainment",
+      "sentiment": 0.49,
       "label": "Bullish",
-      "url": "https://www.mcnews.com.au/2026-fim-awards-malaga-schlein-sanders-marquez/"
-    },
-    {
-      "title": "Chelsea Wiggins remains fighting for life one week after horror Lockyer Valley quadruple fatal",
-      "source": "7NEWS.com.au",
-      "sentiment": 0.878,
-      "label": "Bullish",
-      "url": "https://7news.com.au/news/qld/chelsea-wiggins-remains-fighting-for-life-one-week-after-horror-lockyer-valley-quadruple-fatal-c-23259262"
-    },
-    {
-      "title": "US rate hike fear hits gold, silver prices",
-      "source": "BusinessLine",
-      "sentiment": 0.361,
-      "label": "Bullish",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/us-rate-hike-fear-hits-gold-silver-prices/article71783399.ece"
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_476e2aa5-d74e-4f69-bb41-7502be4c3658"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-07T09:12:24.711520",
+  "fetched_at": "2026-12-07T11:52:50.719039",
   "date": "2026-12-07"
 }
