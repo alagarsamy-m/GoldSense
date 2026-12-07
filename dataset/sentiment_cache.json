@@ -1,46 +1,46 @@
 {
-  "score": -0.0144,
-  "label": "Neutral",
-  "confidence": "medium",
-  "article_count": 9,
+  "score": 0.1391,
+  "label": "Bullish",
+  "confidence": "high",
+  "article_count": 11,
   "top_headlines": [
     {
-      "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-      "source": "Livemint",
-      "sentiment": 0.923,
-      "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html"
-    },
-    {
-      "title": "Armed fighters take foreign hostages at Pakistan\u2019s Barrick copper-gold mine - Al Jazeera",
-      "source": "Slashdot.org",
-      "sentiment": -0.84,
+      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+      "source": "Abcnews.com",
+      "sentiment": -0.923,
       "label": "Bearish",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186969693"
+      "url": "https://abcnews.com/International/wireStory/canadian-company-suspends-operations-pakistan-mining-project-after-138700000"
     },
     {
-      "title": "\u201cMy time will come\u201d: How Anthony Joshua has been dealing with the emotional toll of losing his two closest friends in a tragic Nigeria car crash as he prepares to face Tyson Fury",
+      "title": "Deadly attack on Pakistan's Reko Diq mine claims 9 lives, Canada company halts operations",
       "source": "The Times of India",
-      "sentiment": -0.758,
+      "sentiment": -0.893,
       "label": "Bearish",
-      "url": "https://timesofindia.indiatimes.com/sports/international-sports/my-time-will-come-how-anthony-joshua-has-been-dealing-with-the-emotional-toll-of-losing-his-two-closest-friends-in-a-tragic-nigeria-car-crash-as-he-prepares-to-face-tyson-fury/articleshow/136477435.cms"
+      "url": "https://timesofindia.indiatimes.com/world/pakistan/deadly-attack-on-pakistans-reko-diq-mine-claims-9-lives-canada-company-halts-operations/articleshow/136495862.cms"
     },
     {
-      "title": "BofA cuts 2027 gold and silver forecasts",
-      "source": "Hurriyet Daily News",
-      "sentiment": -0.67,
-      "label": "Bearish",
-      "url": "https://www.hurriyetdailynews.com/bofa-cuts-2027-gold-and-silver-forecasts-230183"
-    },
-    {
-      "title": "About 1,000 workers rescued after attack on Pakistan's largest gold and copper mine",
-      "source": "Dpa-international.com",
-      "sentiment": 0.599,
+      "title": "FIM Awards: Schlein\u2019s swagger, Sanders\u2019 gold and M\u00e1rquez\u2019s ten fingers",
+      "source": "Mcnews.com.au",
+      "sentiment": 0.886,
       "label": "Bullish",
-      "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261205-930-100177/"
+      "url": "https://www.mcnews.com.au/2026-fim-awards-malaga-schlein-sanders-marquez/"
+    },
+    {
+      "title": "Chelsea Wiggins remains fighting for life one week after horror Lockyer Valley quadruple fatal",
+      "source": "7NEWS.com.au",
+      "sentiment": 0.878,
+      "label": "Bullish",
+      "url": "https://7news.com.au/news/qld/chelsea-wiggins-remains-fighting-for-life-one-week-after-horror-lockyer-valley-quadruple-fatal-c-23259262"
+    },
+    {
+      "title": "US rate hike fear hits gold, silver prices",
+      "source": "BusinessLine",
+      "sentiment": 0.361,
+      "label": "Bullish",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/us-rate-hike-fear-hits-gold-silver-prices/article71783399.ece"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-06T10:40:19.800606",
-  "date": "2026-12-06"
+  "fetched_at": "2026-12-07T09:12:24.711520",
+  "date": "2026-12-07"
 }
