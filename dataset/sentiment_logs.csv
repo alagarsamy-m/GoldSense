@@ -1,4 +1,5 @@
 date,sentiment_score,sentiment_label,confidence,article_count,created_at
+2026-12-08,0.5524,Bullish,medium,5,2026-12-08T13:31:23.976489
 2026-12-07,0.1391,Bullish,high,11,2026-12-07T09:12:24.711894
 2026-12-06,-0.0144,Neutral,medium,9,2026-12-06T10:40:19.801259
 2026-12-05,0.092,Bullish,medium,6,2026-12-05T10:59:20.125893

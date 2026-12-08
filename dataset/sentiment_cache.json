@@ -1,39 +1,46 @@
 {
-  "score": 0.0591,
+  "score": 0.5524,
   "label": "Bullish",
-  "confidence": "low",
-  "article_count": 4,
+  "confidence": "medium",
+  "article_count": 5,
   "top_headlines": [
     {
-      "title": "4 Reasons Precious Metals May Have Found Their Floor",
-      "source": "Biztoc.com",
-      "sentiment": 0.71,
+      "title": "UntilGone Holiday Gift Guide Deals for From $11 + free shipping w/ $25",
+      "source": "Dealnews.com",
+      "sentiment": 0.926,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/eda4066c4411a61e"
+      "url": "https://www.dealnews.com/Until-Gone-Holiday-Gift-Guide-Deals-for-From-11-free-shipping-w-25/22472735.html"
     },
     {
-      "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
-      "source": "Slashdot.org",
-      "sentiment": -0.963,
-      "label": "Bearish",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186981549"
+      "title": "The Economic Times Wealth - December 7, 2026",
+      "source": "Rlsbb.cc",
+      "sentiment": 0.844,
+      "label": "Bullish",
+      "url": "https://post.rlsbb.cc/the-economic-times-wealth-december-7-2026/"
     },
     {
-      "title": "YouTube (Tarnished) Gold: A Rumble In The Metro",
-      "source": "Duke Basketball Report",
-      "sentiment": -0.542,
-      "label": "Bearish",
-      "url": "https://www.dukebasketballreport.com/national/98341/youtube-tarnished-gold-a-rumble-in-the-metro"
-    },
-    {
-      "title": "Kate Douglass finishes short course swim worlds with 8 gold medals, 9 world records",
+      "title": "Wealthy Borrow Against Gold Bars for Cash as Cyber Concerns Grow...",
       "source": "Yahoo Entertainment",
-      "sentiment": 0.49,
+      "sentiment": 0.802,
       "label": "Bullish",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_476e2aa5-d74e-4f69-bb41-7502be4c3658"
+      "url": "https://finance.yahoo.com/markets/commodities/articles/wealthy-borrow-against-gold-bars-093000939.html"
+    },
+    {
+      "title": "Gold ETFs vs Gold Mutual Funds: Which investment option should investors choose?",
+      "source": "Livemint",
+      "sentiment": 0.361,
+      "label": "Bullish",
+      "url": "https://www.livemint.com/money/personal-finance/gold-etfs-vs-gold-mutual-funds-which-investment-option-should-investors-choose-11796644942401.html"
+    },
+    {
+      "title": "Fluctuations in gold prices: Finance minister urged to direct banks not to pressure borrowers to pay additional amounts",
+      "source": "The Times of India",
+      "sentiment": 0.244,
+      "label": "Bullish",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/fluctuations-in-gold-prices-finance-minister-urged-to-direct-banks-not-to-pressure-borrowers-to-pay-additional-amounts/articleshow/136530086.cms"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-07T11:52:50.719039",
-  "date": "2026-12-07"
+  "fetched_at": "2026-12-08T13:31:23.976066",
+  "date": "2026-12-08"
 }
