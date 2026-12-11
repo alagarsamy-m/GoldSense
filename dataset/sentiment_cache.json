@@ -1,32 +1,25 @@
 {
-  "score": -0.2965,
+  "score": -0.9398,
   "label": "Bearish",
   "confidence": "low",
-  "article_count": 3,
+  "article_count": 2,
   "top_headlines": [
     {
-      "title": "November home sales plunge nearly 15%, even as prices finally fall - CNBC",
-      "source": "Slashdot.org",
-      "sentiment": -0.637,
+      "title": "Terrorist Attack on Mine Ignites Conflict Between Taliban and Pakistan",
+      "source": "Breitbart News",
+      "sentiment": -0.984,
       "label": "Bearish",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187016168"
+      "url": "https://www.breitbart.com/asia/2026/12/10/terrorist-attack-on-mine-ignites-conflict-between-taliban-and-pakistan/"
     },
     {
-      "title": "Amazon - LEDLampsWorld Christmas Angel Tree Topper Gold $14.49",
-      "source": "Dealcatcher.com",
-      "sentiment": 0.34,
-      "label": "Bullish",
-      "url": "https://www.dealcatcher.com/deals/occasions/christmas/ledlampsworld-christmas-angel-tree-topper-gold-500441"
-    },
-    {
-      "title": "Target - Gold & Red Christmas Tree Ornament Variety Earring Set, 6-Pack $8.40",
-      "source": "Dealcatcher.com",
-      "sentiment": -0.309,
+      "title": "Two arrested after a gun, drugs, gold seized in Clonmel",
+      "source": "RTE",
+      "sentiment": -0.896,
       "label": "Bearish",
-      "url": "https://www.dealcatcher.com/deals/occasions/christmas/gold-red-christmas-tree-ornament-variety-earring-499992"
+      "url": "https://www.rte.ie/news/regional/2026/1210/1602514-clonmel-gun-drugs-seizure/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-10T17:04:28.178529",
-  "date": "2026-12-10"
+  "fetched_at": "2026-12-11T18:28:58.406642",
+  "date": "2026-12-11"
 }
