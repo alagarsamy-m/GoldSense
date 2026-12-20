@@ -1,46 +1,46 @@
 {
-  "score": 0.2473,
-  "label": "Bullish",
-  "confidence": "medium",
-  "article_count": 9,
+  "score": 0.022,
+  "label": "Neutral",
+  "confidence": "high",
+  "article_count": 10,
   "top_headlines": [
     {
-      "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-      "source": "Economictimes.com",
-      "sentiment": 0.844,
-      "label": "Bullish",
-      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms"
-    },
-    {
-      "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-      "source": "Economictimes.com",
-      "sentiment": 0.691,
-      "label": "Bullish",
-      "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms"
-    },
-    {
-      "title": "\u2018I Can Live With A\u2019ja Wilson at 6,\u2019 \u2018I Cannot Live With Caitlin Clark Being at 54\u2019 \u2013 Linda Cohn Questions Bleacher Report\u2019s Top Athlete Rankings",
-      "source": "Pro Football Network",
-      "sentiment": 0.791,
-      "label": "Bullish",
-      "url": "https://www.profootballnetwork.com/wnba/linda-cohn-caitlin-clark-rankings/"
-    },
-    {
-      "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-      "source": "Business Standard",
-      "sentiment": -0.421,
+      "title": "Gold price forecast: Yellow metal hovers at low of \u20b91.25 lakh amid Fed rate hike risks; should investors remain bullish?",
+      "source": "Livemint",
+      "sentiment": -0.66,
       "label": "Bearish",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html"
     },
     {
-      "title": "He Gave His Plain Gray Bathroom a Designer Look Without Installing a Single Wall Tile",
-      "source": "Homedit.com",
-      "sentiment": 0.296,
+      "title": "Sanju Samson's quiet support helps Kerala fisherman's son win Khelo India gold",
+      "source": "Rediff.com",
+      "sentiment": 0.908,
       "label": "Bullish",
-      "url": "https://www.homedit.com/he-gave-his-plain-gray-bathroom-a-designer-look-without-installing-a-single-wall-tile/"
+      "url": "https://www.rediff.com/sports/report/sanju-samson-quiet-support-helps-fishermans-son-athul-win-khelo-india-gold/20261219.htm"
+    },
+    {
+      "title": "How falling gold prices could revive India's jewellery sales after months of weak demand",
+      "source": "Livemint",
+      "sentiment": 0.477,
+      "label": "Bullish",
+      "url": "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html"
+    },
+    {
+      "title": "Samson Foundation Backs Gold Medalist Athul TM",
+      "source": "Rediff.com",
+      "sentiment": 0.859,
+      "label": "Bullish",
+      "url": "https://www.rediff.com/sports/report/fishermans-son-athul-sprints-to-kiyg-gold-with-samsons-support/20261219.htm"
+    },
+    {
+      "title": "Amid the rubble, Gaza\u2019s \u2018red gold\u2019 strawberries grow again",
+      "source": "Al Jazeera English",
+      "sentiment": -0.67,
+      "label": "Bearish",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-19T08:16:44.878872",
-  "date": "2026-12-19"
+  "fetched_at": "2026-12-20T08:31:46.048219",
+  "date": "2026-12-20"
 }

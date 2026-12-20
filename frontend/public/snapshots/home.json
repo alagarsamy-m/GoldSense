@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T08:16:50.149106Z",
+  "generated_at": "2026-12-20T08:31:52.457713Z",
   "today": {
-    "generated_at": "2026-12-19T08:16:50.149106Z",
-    "date": "2026-12-19",
+    "generated_at": "2026-12-20T08:31:52.457713Z",
+    "date": "2026-12-20",
     "reference_mode": "live_last",
     "quote_label": "Live last available price",
     "quote_note": "This is the latest live or delayed market quote, not the official open or final close.",
     "live_usd": 3677.9,
     "usd_inr_rate": 92.31,
     "verified_date": "2026-12-18",
-    "as_of": "2026-12-19T08:16:52.304538Z",
+    "as_of": "2026-12-20T08:31:55.190101Z",
     "source": "yfinance",
     "market_status": "live",
     "is_live": true,
@@ -28,31 +28,31 @@
     }
   },
   "tomorrow": {
-    "generated_at": "2026-12-19T08:16:50.149106Z",
-    "prediction_date": "2026-12-20",
-    "target_date": "2026-12-20",
+    "generated_at": "2026-12-20T08:31:52.457713Z",
+    "prediction_date": "2026-12-21",
+    "target_date": "2026-12-21",
     "target_type": "calendar_close",
     "reference_mode": "live_last",
-    "market_closed": true,
+    "market_closed": false,
     "last_data_date": "2026-12-18",
     "last_actual_usd": 3677.9,
     "reference_live_usd": 3677.9,
-    "reference_as_of": "2026-12-19T08:16:51.555380Z",
+    "reference_as_of": "2026-12-20T08:31:54.324147Z",
     "reference_source": "yfinance",
     "reference_market_status": "live",
     "reference_is_live": true,
     "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-    "tomorrow_usd": 3677.9,
+    "tomorrow_usd": 3679.48,
     "usd_inr_rate": 92.31,
     "trend": "stable",
     "direction_vs_today": "stable",
-    "direction_delta_pct": 0.0,
-    "direction_delta_usd": 0.0,
-    "pct_change": 0.0,
-    "tomorrow_price_24k_per_gram": 11917.43,
-    "tomorrow_price_22k_per_gram": 10924.31,
-    "tomorrow_price_24k_per_10g": 119174.27,
-    "tomorrow_price_22k_per_10g": 109243.08,
+    "direction_delta_pct": 0.043,
+    "direction_delta_usd": 1.58,
+    "pct_change": 0.043,
+    "tomorrow_price_24k_per_gram": 11922.56,
+    "tomorrow_price_22k_per_gram": 10929.01,
+    "tomorrow_price_24k_per_10g": 119225.56,
+    "tomorrow_price_22k_per_10g": 109290.1,
     "tomorrow_pricing_formula": {
       "base_formula": "(USD_per_oz * USDINR) / 31.1035",
       "customs_duty_pct": 6.0,
@@ -60,55 +60,65 @@
       "mumbai_premium_pct": 0.0,
       "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
     },
-    "as_of": "2026-12-19T08:16:51.555380Z",
+    "confidence_interval": {
+      "lower_usd": 3635.89,
+      "upper_usd": 3749.18,
+      "lower_24k_per_gram": 11781.29,
+      "upper_24k_per_gram": 12148.39,
+      "lower_22k_per_gram": 10799.51,
+      "upper_22k_per_gram": 11136.03,
+      "interval_pct": 3.08
+    },
+    "direction_confidence": 60.6,
+    "as_of": "2026-12-20T08:31:54.324147Z",
     "source": "model_forecast",
-    "market_status": "market_closed",
+    "market_status": "forecast",
     "is_live": false,
     "sentiment": {
-      "score": 0.2473,
-      "label": "Bullish",
-      "confidence": "medium",
+      "score": 0.022,
+      "label": "Neutral",
+      "confidence": "high",
       "signal": "Neutral",
-      "article_count": 9,
+      "article_count": 10,
       "source": "newsapi",
       "top_headlines": [
         {
-          "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
-          "source": "Economictimes.com",
-          "sentiment": 0.844,
-          "label": "Bullish",
-          "url": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms"
-        },
-        {
-          "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
-          "source": "Economictimes.com",
-          "sentiment": 0.691,
-          "label": "Bullish",
-          "url": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms"
-        },
-        {
-          "title": "\u2018I Can Live With A\u2019ja Wilson at 6,\u2019 \u2018I Cannot Live With Caitlin Clark Being at 54\u2019 \u2013 Linda Cohn Questions Bleacher Report\u2019s Top Athlete Rankings",
-          "source": "Pro Football Network",
-          "sentiment": 0.791,
-          "label": "Bullish",
-          "url": "https://www.profootballnetwork.com/wnba/linda-cohn-caitlin-clark-rankings/"
-        },
-        {
-          "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-          "source": "Business Standard",
-          "sentiment": -0.421,
+          "title": "Gold price forecast: Yellow metal hovers at low of \u20b91.25 lakh amid Fed rate hike risks; should investors remain bullish?",
+          "source": "Livemint",
+          "sentiment": -0.66,
           "label": "Bearish",
-          "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+          "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html"
         },
         {
-          "title": "He Gave His Plain Gray Bathroom a Designer Look Without Installing a Single Wall Tile",
-          "source": "Homedit.com",
-          "sentiment": 0.296,
+          "title": "Sanju Samson's quiet support helps Kerala fisherman's son win Khelo India gold",
+          "source": "Rediff.com",
+          "sentiment": 0.908,
           "label": "Bullish",
-          "url": "https://www.homedit.com/he-gave-his-plain-gray-bathroom-a-designer-look-without-installing-a-single-wall-tile/"
+          "url": "https://www.rediff.com/sports/report/sanju-samson-quiet-support-helps-fishermans-son-athul-win-khelo-india-gold/20261219.htm"
+        },
+        {
+          "title": "How falling gold prices could revive India's jewellery sales after months of weak demand",
+          "source": "Livemint",
+          "sentiment": 0.477,
+          "label": "Bullish",
+          "url": "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html"
+        },
+        {
+          "title": "Samson Foundation Backs Gold Medalist Athul TM",
+          "source": "Rediff.com",
+          "sentiment": 0.859,
+          "label": "Bullish",
+          "url": "https://www.rediff.com/sports/report/fishermans-son-athul-sprints-to-kiyg-gold-with-samsons-support/20261219.htm"
+        },
+        {
+          "title": "Amid the rubble, Gaza\u2019s \u2018red gold\u2019 strawberries grow again",
+          "source": "Al Jazeera English",
+          "sentiment": -0.67,
+          "label": "Bearish",
+          "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again"
         }
       ],
-      "fetched_at": "2026-12-19T08:16:44.878872"
+      "fetched_at": "2026-12-20T08:31:46.048219"
     },
     "model_info": {
       "trained_at": "2026-12-14T15:02:19.795258Z",
@@ -126,7 +136,7 @@
     }
   },
   "week": {
-    "generated_at": "2026-12-19T08:16:50.149106Z",
+    "generated_at": "2026-12-20T08:31:52.457713Z",
     "forecast": [
       {
         "date": "2026-12-14",
@@ -328,7 +338,7 @@
     "market_context": {
       "usd_per_oz": 3677.9,
       "usd_inr_rate": 92.31,
-      "as_of": "2026-12-19T08:16:50.928241Z",
+      "as_of": "2026-12-20T08:31:53.462902Z",
       "source": "yfinance",
       "market_status": "live",
       "is_live": true,
@@ -338,6 +348,34 @@
   },
   "accuracy": {
     "preview": [
+      {
+        "prediction_date": "2026-12-19",
+        "target_date": "2026-12-19",
+        "predicted_on": "2026-12-18",
+        "horizon": "D1",
+        "predicted_price_usd": 3689.8,
+        "actual_price_usd": 3677.9,
+        "difference": -11.9,
+        "pct_error": 0.324,
+        "predicted_price_24k_per_gram": 11973.47,
+        "actual_price_24k_per_gram": 11934.86,
+        "difference_24k_per_gram": -38.61,
+        "pct_error_24k_per_gram": 0.324,
+        "predicted_price_22k_per_gram": 10975.68,
+        "actual_price_22k_per_gram": 10940.28,
+        "difference_22k_per_gram": -35.4,
+        "pct_error_22k_per_gram": 0.324,
+        "predicted_price_24k_per_10g": 119734.71,
+        "actual_price_24k_per_10g": 119348.56,
+        "predicted_price_22k_per_10g": 109756.82,
+        "actual_price_22k_per_10g": 109402.84,
+        "direction_correct": 1,
+        "predicted_trend": "stable",
+        "actual_trend": "stable",
+        "location": "India benchmark",
+        "status": "evaluated",
+        "created_at": "2026-12-20T08:31:48Z"
+      },
       {
         "prediction_date": "2026-12-18",
         "target_date": "2026-12-18",
@@ -505,37 +543,9 @@
         "location": "India benchmark",
         "status": "evaluated",
         "created_at": "2026-12-14T15:01:29Z"
-      },
-      {
-        "prediction_date": "2026-12-12",
-        "target_date": "2026-12-12",
-        "predicted_on": "2026-12-11",
-        "horizon": "D1",
-        "predicted_price_usd": 3744.4,
-        "actual_price_usd": 3743.7,
-        "difference": -0.7,
-        "pct_error": 0.019,
-        "predicted_price_24k_per_gram": 12133.96,
-        "actual_price_24k_per_gram": 12131.69,
-        "difference_24k_per_gram": -2.27,
-        "pct_error_24k_per_gram": 0.019,
-        "predicted_price_22k_per_gram": 11122.79,
-        "actual_price_22k_per_gram": 11120.71,
-        "difference_22k_per_gram": -2.08,
-        "pct_error_22k_per_gram": 0.019,
-        "predicted_price_24k_per_10g": 121339.57,
-        "actual_price_24k_per_10g": 121316.89,
-        "predicted_price_22k_per_10g": 111227.94,
-        "actual_price_22k_per_10g": 111207.15,
-        "direction_correct": 1,
-        "predicted_trend": "stable",
-        "actual_trend": "stable",
-        "location": "India benchmark",
-        "status": "evaluated",
-        "created_at": "2026-12-13T16:21:53Z"
       }
     ],
-    "count": 251
+    "count": 252
   },
   "model_info": {
     "trained_at": "2026-12-14T15:02:19.795258Z",
