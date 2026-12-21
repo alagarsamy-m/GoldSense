@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:39:03.424093Z",
+  "generated_at": "2026-12-21T09:21:05.916301Z",
   "prediction_date": "2026-12-22",
   "target_date": "2026-12-22",
   "target_type": "calendar_close",
@@ -7,23 +7,23 @@
   "market_closed": false,
   "last_data_date": "2026-12-21",
   "last_actual_usd": 3673.8,
-  "reference_live_usd": 3674.3,
-  "reference_as_of": "2026-12-21T06:39:05.653778Z",
+  "reference_live_usd": 3663.8,
+  "reference_as_of": "2026-12-21T09:21:07.444201Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3675.84,
-  "usd_inr_rate": 92.34,
+  "tomorrow_usd": 3665.34,
+  "usd_inr_rate": 92.4025,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.042,
   "direction_delta_usd": 1.54,
   "pct_change": 0.042,
-  "tomorrow_price_24k_per_gram": 11914.62,
-  "tomorrow_price_22k_per_gram": 10921.74,
-  "tomorrow_price_24k_per_10g": 119146.24,
-  "tomorrow_price_22k_per_10g": 109217.39,
+  "tomorrow_price_24k_per_gram": 11888.62,
+  "tomorrow_price_22k_per_gram": 10897.9,
+  "tomorrow_price_24k_per_10g": 118886.17,
+  "tomorrow_price_22k_per_10g": 108978.99,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,47 +32,54 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3621.2,
-    "upper_usd": 3737.58,
-    "lower_24k_per_gram": 11737.52,
-    "upper_24k_per_gram": 12114.73,
-    "lower_22k_per_gram": 10759.39,
-    "upper_22k_per_gram": 11105.17,
-    "interval_pct": 3.17
+    "lower_usd": 3611.0,
+    "upper_usd": 3726.73,
+    "lower_24k_per_gram": 11712.36,
+    "upper_24k_per_gram": 12087.75,
+    "lower_22k_per_gram": 10736.33,
+    "upper_22k_per_gram": 11080.44,
+    "interval_pct": 3.16
   },
-  "direction_confidence": 58.9,
-  "as_of": "2026-12-21T06:39:05.653778Z",
+  "direction_confidence": 59.4,
+  "as_of": "2026-12-21T09:21:07.444201Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": -0.0257,
-    "label": "Neutral",
+    "score": 0.12,
+    "label": "Bullish",
     "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 7,
+    "article_count": 8,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Her Late Husband Paid $23,305 for Five Gold Bars in 2005. The 74-Year-Old Widow Found Them in His Safe Deposit Box Worth $184,527, and the Gain From His Lifetime Will Never Be Taxed",
-        "source": "Biztoc.com",
-        "sentiment": 0.954,
+        "title": "A Gold Buckle of Her Own: Hali Williams Becomes a Second Generation World Champion",
+        "source": "Roundtable.io",
+        "sentiment": 0.912,
         "label": "Bullish",
-        "url": "https://biztoc.com/x/e0faa0a6aa930ca2"
+        "url": "https://roundtable.io/sports/rodeo/timed-events/a-gold-buckle-of-her-own-hali-williams-becomes-a-second-generation-world-champion"
       },
       {
-        "title": "Barrick issues force majeure notice as Reko Diq operations remain suspended",
-        "source": "Parrhesianews.co.uk",
-        "sentiment": -0.823,
+        "title": "Cops summon Sri Semantan gold shop founder, top management",
+        "source": "Free Malaysia Today",
+        "sentiment": -0.818,
         "label": "Bearish",
-        "url": "https://parrhesianews.co.uk/en/business/barrick-force-majeure-reko-diq-operations-suspended"
+        "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cops-summon-sri-semantan-gold-shop-founder-top-management"
       },
       {
-        "title": "Gold Coast reporter Georgia Costi announced as new Weekend Sunrise weather presenter - following James Tobin's exit",
-        "source": "Dailymail.com",
-        "sentiment": 0.421,
+        "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+        "source": "BBC News",
+        "sentiment": 0.681,
         "label": "Bullish",
-        "url": "https://www.dailymail.com/tvshowbiz/article-16381077/Sunrise-presenter-James-Tobin-replacement.html"
+        "url": "https://www.bbc.com/sport/athletics/articles/c9vg2mmr4jg4o"
+      },
+      {
+        "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+        "source": "BBC News",
+        "sentiment": 0.681,
+        "label": "Bullish",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o"
       },
       {
         "title": "Kogan Internet nbn 100 (Gold) & nbn 500 (Gold Plus) $68.90/Month for 12 Months ($85.90 Thereafter, M2M) @ Kogan Internet",
@@ -80,16 +87,9 @@
         "sentiment": -0.296,
         "label": "Bearish",
         "url": "https://www.ozbargain.com.au/node/989752"
-      },
-      {
-        "title": "Gold price decreases in domestic market today",
-        "source": "Khabarhub.com",
-        "sentiment": -0.126,
-        "label": "Bearish",
-        "url": "https://english.khabarhub.com/2026/20/580111/"
       }
     ],
-    "fetched_at": "2026-12-21T06:37:48.060240"
+    "fetched_at": "2026-12-21T09:21:01.303409"
   },
   "model_info": {
     "trained_at": "2026-12-21T06:39:02.910056Z",
