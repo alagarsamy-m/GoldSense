@@ -1,46 +1,46 @@
 {
-  "score": 0.022,
+  "score": -0.0257,
   "label": "Neutral",
-  "confidence": "high",
-  "article_count": 10,
+  "confidence": "medium",
+  "article_count": 7,
   "top_headlines": [
     {
-      "title": "Gold price forecast: Yellow metal hovers at low of \u20b91.25 lakh amid Fed rate hike risks; should investors remain bullish?",
-      "source": "Livemint",
-      "sentiment": -0.66,
+      "title": "Her Late Husband Paid $23,305 for Five Gold Bars in 2005. The 74-Year-Old Widow Found Them in His Safe Deposit Box Worth $184,527, and the Gain From His Lifetime Will Never Be Taxed",
+      "source": "Biztoc.com",
+      "sentiment": 0.954,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/e0faa0a6aa930ca2"
+    },
+    {
+      "title": "Barrick issues force majeure notice as Reko Diq operations remain suspended",
+      "source": "Parrhesianews.co.uk",
+      "sentiment": -0.823,
       "label": "Bearish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html"
+      "url": "https://parrhesianews.co.uk/en/business/barrick-force-majeure-reko-diq-operations-suspended"
     },
     {
-      "title": "Sanju Samson's quiet support helps Kerala fisherman's son win Khelo India gold",
-      "source": "Rediff.com",
-      "sentiment": 0.908,
+      "title": "Gold Coast reporter Georgia Costi announced as new Weekend Sunrise weather presenter - following James Tobin's exit",
+      "source": "Dailymail.com",
+      "sentiment": 0.421,
       "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/sanju-samson-quiet-support-helps-fishermans-son-athul-win-khelo-india-gold/20261219.htm"
+      "url": "https://www.dailymail.com/tvshowbiz/article-16381077/Sunrise-presenter-James-Tobin-replacement.html"
     },
     {
-      "title": "How falling gold prices could revive India's jewellery sales after months of weak demand",
-      "source": "Livemint",
-      "sentiment": 0.477,
-      "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html"
-    },
-    {
-      "title": "Samson Foundation Backs Gold Medalist Athul TM",
-      "source": "Rediff.com",
-      "sentiment": 0.859,
-      "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/fishermans-son-athul-sprints-to-kiyg-gold-with-samsons-support/20261219.htm"
-    },
-    {
-      "title": "Amid the rubble, Gaza\u2019s \u2018red gold\u2019 strawberries grow again",
-      "source": "Al Jazeera English",
-      "sentiment": -0.67,
+      "title": "Kogan Internet nbn 100 (Gold) & nbn 500 (Gold Plus) $68.90/Month for 12 Months ($85.90 Thereafter, M2M) @ Kogan Internet",
+      "source": "Ozbargain.com.au",
+      "sentiment": -0.296,
       "label": "Bearish",
-      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again"
+      "url": "https://www.ozbargain.com.au/node/989752"
+    },
+    {
+      "title": "Gold price decreases in domestic market today",
+      "source": "Khabarhub.com",
+      "sentiment": -0.126,
+      "label": "Bearish",
+      "url": "https://english.khabarhub.com/2026/20/580111/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-20T08:31:46.048219",
-  "date": "2026-12-20"
+  "fetched_at": "2026-12-21T06:37:48.060240",
+  "date": "2026-12-21"
 }
