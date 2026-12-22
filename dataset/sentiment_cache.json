@@ -1,46 +1,46 @@
 {
-  "score": 0.12,
+  "score": 0.078,
   "label": "Bullish",
-  "confidence": "medium",
-  "article_count": 8,
+  "confidence": "high",
+  "article_count": 12,
   "top_headlines": [
     {
-      "title": "A Gold Buckle of Her Own: Hali Williams Becomes a Second Generation World Champion",
-      "source": "Roundtable.io",
-      "sentiment": 0.912,
-      "label": "Bullish",
-      "url": "https://roundtable.io/sports/rodeo/timed-events/a-gold-buckle-of-her-own-hali-williams-becomes-a-second-generation-world-champion"
-    },
-    {
-      "title": "Cops summon Sri Semantan gold shop founder, top management",
-      "source": "Free Malaysia Today",
-      "sentiment": -0.818,
+      "title": "Former Gold Coast councillor Ryan Bayldon-Lumsden found not guilty of stepfather's murder",
+      "source": "Dailymail.com",
+      "sentiment": -0.899,
       "label": "Bearish",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cops-summon-sri-semantan-gold-shop-founder-top-management"
+      "url": "https://www.dailymail.com/news/article-16384685/ryan-bayldon-lumsden-gold-coast-councillor-murder-acquittal.html"
     },
     {
-      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-      "source": "BBC News",
-      "sentiment": 0.681,
+      "title": "Hurricanes Receive Strong Endorsement After Beating NHL\u2019s Best",
+      "source": "Heavy.com",
+      "sentiment": 0.888,
       "label": "Bullish",
-      "url": "https://www.bbc.com/sport/athletics/articles/c9vg2mmr4jg4o"
+      "url": "https://heavy.com/sports/nhl/carolina-hurricanes/hurricanes-receive-strong-endorsement-after-beating-nhls-best/"
     },
     {
-      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-      "source": "BBC News",
-      "sentiment": 0.681,
+      "title": "Kim Hee Ae, Noh Sang Hyun, And More Impress At Script Reading For New Drama \u201cGold Digger\u201d",
+      "source": "soompi",
+      "sentiment": 0.888,
       "label": "Bullish",
-      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o"
+      "url": "https://www.soompi.com/article/1898949wpp/kim-hee-ae-noh-sang-hyun-and-more-impress-at-script-reading-for-new-drama-gold-digger"
     },
     {
-      "title": "Kogan Internet nbn 100 (Gold) & nbn 500 (Gold Plus) $68.90/Month for 12 Months ($85.90 Thereafter, M2M) @ Kogan Internet",
-      "source": "Ozbargain.com.au",
-      "sentiment": -0.296,
+      "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+      "source": "Biztoc.com",
+      "sentiment": 0.818,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/6638cb1fda59e82b"
+    },
+    {
+      "title": "FM Sitharaman urges banks to give gold loan borrowers time amid additional repayment demands",
+      "source": "The Times of India",
+      "sentiment": -0.421,
       "label": "Bearish",
-      "url": "https://www.ozbargain.com.au/node/989752"
+      "url": "https://economictimes.indiatimes.com/news/india/fm-sitharaman-urges-banks-to-give-gold-loan-borrowers-time-amid-additional-repayment-demands/videoshow/136915555.cms"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-21T09:21:01.303409",
-  "date": "2026-12-21"
+  "fetched_at": "2026-12-22T09:19:15.143946",
+  "date": "2026-12-22"
 }

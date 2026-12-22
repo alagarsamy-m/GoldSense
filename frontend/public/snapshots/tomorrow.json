@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T09:21:05.916301Z",
-  "prediction_date": "2026-12-22",
-  "target_date": "2026-12-22",
+  "generated_at": "2026-12-22T09:19:22.393227Z",
+  "prediction_date": "2026-12-23",
+  "target_date": "2026-12-23",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": false,
-  "last_data_date": "2026-12-21",
-  "last_actual_usd": 3673.8,
-  "reference_live_usd": 3663.8,
-  "reference_as_of": "2026-12-21T09:21:07.444201Z",
+  "last_data_date": "2026-12-22",
+  "last_actual_usd": 3612.9,
+  "reference_live_usd": 3612.9,
+  "reference_as_of": "2026-12-22T09:19:24.515880Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3665.34,
-  "usd_inr_rate": 92.4025,
+  "tomorrow_usd": 3614.41,
+  "usd_inr_rate": 92.765,
   "trend": "stable",
   "direction_vs_today": "stable",
   "direction_delta_pct": 0.042,
-  "direction_delta_usd": 1.54,
+  "direction_delta_usd": 1.51,
   "pct_change": 0.042,
-  "tomorrow_price_24k_per_gram": 11888.62,
-  "tomorrow_price_22k_per_gram": 10897.9,
-  "tomorrow_price_24k_per_10g": 118886.17,
-  "tomorrow_price_22k_per_10g": 108978.99,
+  "tomorrow_price_24k_per_gram": 11769.44,
+  "tomorrow_price_22k_per_gram": 10788.66,
+  "tomorrow_price_24k_per_10g": 117694.44,
+  "tomorrow_price_22k_per_10g": 107886.57,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,64 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3611.0,
-    "upper_usd": 3726.73,
-    "lower_24k_per_gram": 11712.36,
-    "upper_24k_per_gram": 12087.75,
-    "lower_22k_per_gram": 10736.33,
-    "upper_22k_per_gram": 11080.44,
-    "interval_pct": 3.16
+    "lower_usd": 3568.3,
+    "upper_usd": 3670.91,
+    "lower_24k_per_gram": 11619.28,
+    "upper_24k_per_gram": 11953.42,
+    "lower_22k_per_gram": 10651.01,
+    "upper_22k_per_gram": 10957.3,
+    "interval_pct": 2.84
   },
-  "direction_confidence": 59.4,
-  "as_of": "2026-12-21T09:21:07.444201Z",
+  "direction_confidence": 60.4,
+  "as_of": "2026-12-22T09:19:24.515880Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.12,
+    "score": 0.078,
     "label": "Bullish",
-    "confidence": "medium",
+    "confidence": "high",
     "signal": "Neutral",
-    "article_count": 8,
+    "article_count": 12,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "A Gold Buckle of Her Own: Hali Williams Becomes a Second Generation World Champion",
-        "source": "Roundtable.io",
-        "sentiment": 0.912,
-        "label": "Bullish",
-        "url": "https://roundtable.io/sports/rodeo/timed-events/a-gold-buckle-of-her-own-hali-williams-becomes-a-second-generation-world-champion"
-      },
-      {
-        "title": "Cops summon Sri Semantan gold shop founder, top management",
-        "source": "Free Malaysia Today",
-        "sentiment": -0.818,
+        "title": "Former Gold Coast councillor Ryan Bayldon-Lumsden found not guilty of stepfather's murder",
+        "source": "Dailymail.com",
+        "sentiment": -0.899,
         "label": "Bearish",
-        "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/cops-summon-sri-semantan-gold-shop-founder-top-management"
+        "url": "https://www.dailymail.com/news/article-16384685/ryan-bayldon-lumsden-gold-coast-councillor-murder-acquittal.html"
       },
       {
-        "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-        "source": "BBC News",
-        "sentiment": 0.681,
+        "title": "Hurricanes Receive Strong Endorsement After Beating NHL\u2019s Best",
+        "source": "Heavy.com",
+        "sentiment": 0.888,
         "label": "Bullish",
-        "url": "https://www.bbc.com/sport/athletics/articles/c9vg2mmr4jg4o"
+        "url": "https://heavy.com/sports/nhl/carolina-hurricanes/hurricanes-receive-strong-endorsement-after-beating-nhls-best/"
       },
       {
-        "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-        "source": "BBC News",
-        "sentiment": 0.681,
+        "title": "Kim Hee Ae, Noh Sang Hyun, And More Impress At Script Reading For New Drama \u201cGold Digger\u201d",
+        "source": "soompi",
+        "sentiment": 0.888,
         "label": "Bullish",
-        "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o"
+        "url": "https://www.soompi.com/article/1898949wpp/kim-hee-ae-noh-sang-hyun-and-more-impress-at-script-reading-for-new-drama-gold-digger"
       },
       {
-        "title": "Kogan Internet nbn 100 (Gold) & nbn 500 (Gold Plus) $68.90/Month for 12 Months ($85.90 Thereafter, M2M) @ Kogan Internet",
-        "source": "Ozbargain.com.au",
-        "sentiment": -0.296,
+        "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+        "source": "Biztoc.com",
+        "sentiment": 0.818,
+        "label": "Bullish",
+        "url": "https://biztoc.com/x/6638cb1fda59e82b"
+      },
+      {
+        "title": "FM Sitharaman urges banks to give gold loan borrowers time amid additional repayment demands",
+        "source": "The Times of India",
+        "sentiment": -0.421,
         "label": "Bearish",
-        "url": "https://www.ozbargain.com.au/node/989752"
+        "url": "https://economictimes.indiatimes.com/news/india/fm-sitharaman-urges-banks-to-give-gold-loan-borrowers-time-amid-additional-repayment-demands/videoshow/136915555.cms"
       }
     ],
-    "fetched_at": "2026-12-21T09:21:01.303409"
+    "fetched_at": "2026-12-22T09:19:15.143946"
   },
   "model_info": {
     "trained_at": "2026-12-21T06:39:02.910056Z",
