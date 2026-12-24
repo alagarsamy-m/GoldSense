@@ -1,46 +1,46 @@
 {
-  "score": 0.1073,
+  "score": 0.278,
   "label": "Bullish",
-  "confidence": "high",
-  "article_count": 13,
+  "confidence": "medium",
+  "article_count": 8,
   "top_headlines": [
     {
-      "title": "Gold, Silver, and Base Metals Futures Decline Amid Weak Demand and Position-Cutting",
-      "source": "Dailypioneer.com",
-      "sentiment": -0.557,
-      "label": "Bearish",
-      "url": "https://dailypioneer.com/business/gold-silver-and-base-metal-futures-trade-lower-amid-weak-demand"
-    },
-    {
-      "title": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers - Bloomberg.com",
-      "source": "Slashdot.org",
-      "sentiment": -0.922,
-      "label": "Bearish",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=187127736"
-    },
-    {
-      "title": "Indian weightlifting's 2026 brings Mirabai Chanu's high and familiar lows",
-      "source": "Economictimes.com",
-      "sentiment": 0.866,
+      "title": "13 Things To Know About Strictly Winner Tabby Stoecker",
+      "source": "Thepinknews.com",
+      "sentiment": 0.874,
       "label": "Bullish",
-      "url": "https://m.economictimes.com/news/sports/other-sports/indian-weightliftings-2026-brings-mirabai-chanus-high-and-familiar-lows/articleshow/136943201.cms"
+      "url": "https://www.thepinknews.com/2026/12/23/strictly-winner-tabby-stoecker/"
     },
     {
-      "title": "Weightlifting: Chanu Shines, Doping Darkens 2026",
+      "title": "Chebet Named Ambassador For Tata Mumbai Marathon",
       "source": "Rediff.com",
+      "sentiment": 0.823,
+      "label": "Bullish",
+      "url": "https://www.rediff.com/sports/report/olympic-champion-beatrice-chebet-named-tata-mumbai-marathon-ambassador/20261223.htm"
+    },
+    {
+      "title": "Seabridge Gold (TSX:SEA) Stock Could Look Expensive On Its Earnings Story",
+      "source": "Biztoc.com",
+      "sentiment": 0.772,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/51a2aaa7d2d25e29"
+    },
+    {
+      "title": "Pregnant 4-time Olympic gold medalist swimmer slams \u2018rude\u2019 comments criticizing baby bump",
+      "source": "News.com.au",
       "sentiment": 0.718,
       "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/mirabai-chanus-asian-games-silver-highlights-indian-weightlifting/20261222.htm"
+      "url": "https://www.news.com.au/lifestyle/parenting/unfollow-me-pregnant-swimming-icon-fires-back-to-trolls/news-story/b8c238f597ecbd94a556e92b756cb26e"
     },
     {
-      "title": "Gold Fields Ghana Foundation Continues Support For Damang Scholarship Beneficiaries",
-      "source": "Thechronicle.com.gh",
-      "sentiment": 0.637,
-      "label": "Bullish",
-      "url": "https://thechronicle.com.gh/gold-fields-ghana-foundation-continues-support-for-damang-scholarship-beneficiaries/"
+      "title": "Aya Gold & Silver (TSX:AYA) Could Be 38% Undervalued On Boumadine Drill Momentum",
+      "source": "Biztoc.com",
+      "sentiment": -0.361,
+      "label": "Bearish",
+      "url": "https://biztoc.com/x/3b7bef2efb03080a"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-23T08:58:10.607068",
-  "date": "2026-12-23"
+  "fetched_at": "2026-12-24T09:06:10.830964",
+  "date": "2026-12-24"
 }
