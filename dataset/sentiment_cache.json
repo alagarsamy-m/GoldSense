@@ -1,46 +1,46 @@
 {
-  "score": 0.278,
-  "label": "Bullish",
+  "score": -0.0217,
+  "label": "Neutral",
   "confidence": "medium",
-  "article_count": 8,
+  "article_count": 7,
   "top_headlines": [
     {
-      "title": "13 Things To Know About Strictly Winner Tabby Stoecker",
-      "source": "Thepinknews.com",
-      "sentiment": 0.874,
+      "title": "GAMCO Global Gold, Natural Resources & Income Trust Q3 2026 Commentary",
+      "source": "Biztoc.com",
+      "sentiment": 0.935,
       "label": "Bullish",
-      "url": "https://www.thepinknews.com/2026/12/23/strictly-winner-tabby-stoecker/"
+      "url": "https://biztoc.com/x/dcf7706c57455fc8"
     },
     {
-      "title": "Chebet Named Ambassador For Tata Mumbai Marathon",
+      "title": "Equestrian Star Stasya Pandya Wins Gold, Silver At Junior Nationals",
       "source": "Rediff.com",
-      "sentiment": 0.823,
+      "sentiment": 0.912,
       "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/olympic-champion-beatrice-chebet-named-tata-mumbai-marathon-ambassador/20261223.htm"
+      "url": "https://www.rediff.com/sports/report/stasya-pandya-wins-individual-gold-and-team-silver-at-jnec/20261224.htm"
     },
     {
-      "title": "Seabridge Gold (TSX:SEA) Stock Could Look Expensive On Its Earnings Story",
-      "source": "Biztoc.com",
-      "sentiment": 0.772,
-      "label": "Bullish",
-      "url": "https://biztoc.com/x/51a2aaa7d2d25e29"
-    },
-    {
-      "title": "Pregnant 4-time Olympic gold medalist swimmer slams \u2018rude\u2019 comments criticizing baby bump",
-      "source": "News.com.au",
-      "sentiment": 0.718,
-      "label": "Bullish",
-      "url": "https://www.news.com.au/lifestyle/parenting/unfollow-me-pregnant-swimming-icon-fires-back-to-trolls/news-story/b8c238f597ecbd94a556e92b756cb26e"
-    },
-    {
-      "title": "Aya Gold & Silver (TSX:AYA) Could Be 38% Undervalued On Boumadine Drill Momentum",
-      "source": "Biztoc.com",
-      "sentiment": -0.361,
+      "title": "National Hospital health assistant robbed of gold after being threatened with a knife",
+      "source": "Gossiplankanews.com",
+      "sentiment": -0.898,
       "label": "Bearish",
-      "url": "https://biztoc.com/x/3b7bef2efb03080a"
+      "url": "https://english.gossiplankanews.com/2026/12/national-hospital-health-assistant.html"
+    },
+    {
+      "title": "5 men claim trial over RM15mil Seremban gold shop gang robbery",
+      "source": "Free Malaysia Today",
+      "sentiment": -0.735,
+      "label": "Bearish",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/5-men-claim-trial-over-rm15mil-seremban-gold-shop-gang-robbery"
+    },
+    {
+      "title": "Gabriel Iglesias Lone Star Fluffy 2026 1080p WEB H264-CUPCAKES",
+      "source": "Rlsbb.cc",
+      "sentiment": -0.402,
+      "label": "Bearish",
+      "url": "https://post.rlsbb.cc/gabriel-iglesias-lone-star-fluffy-2026-1080p-web-h264-cupcakes/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-24T09:06:10.830964",
-  "date": "2026-12-24"
+  "fetched_at": "2026-12-25T09:18:04.729196",
+  "date": "2026-12-25"
 }
