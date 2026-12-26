@@ -1,46 +1,46 @@
 {
-  "score": -0.0217,
+  "score": 0.0043,
   "label": "Neutral",
-  "confidence": "medium",
-  "article_count": 7,
+  "confidence": "high",
+  "article_count": 13,
   "top_headlines": [
     {
-      "title": "GAMCO Global Gold, Natural Resources & Income Trust Q3 2026 Commentary",
-      "source": "Biztoc.com",
-      "sentiment": 0.935,
-      "label": "Bullish",
-      "url": "https://biztoc.com/x/dcf7706c57455fc8"
+      "title": "Add Trump's gold card program to the list of his embarrassing flops this year as it falls just $50 trillion short of its $50 trillion aim [Followup]",
+      "source": "Fark.com",
+      "sentiment": -0.84,
+      "label": "Bearish",
+      "url": "https://www.fark.com/comments/14302850/Add-Trumps-gold-card-program-to-list-of-his-embarrassing-flops-this-year-as-it-falls-just-$50-trillion-short-of-its-$50-trillion-aim"
     },
     {
-      "title": "Equestrian Star Stasya Pandya Wins Gold, Silver At Junior Nationals",
-      "source": "Rediff.com",
-      "sentiment": 0.912,
-      "label": "Bullish",
-      "url": "https://www.rediff.com/sports/report/stasya-pandya-wins-individual-gold-and-team-silver-at-jnec/20261224.htm"
-    },
-    {
-      "title": "National Hospital health assistant robbed of gold after being threatened with a knife",
+      "title": "2.4 million worth of gold jewelry missing of pilgrims who came on Kataragama pilgrimage - Kept in a single bag for extra safety",
       "source": "Gossiplankanews.com",
-      "sentiment": -0.898,
-      "label": "Bearish",
-      "url": "https://english.gossiplankanews.com/2026/12/national-hospital-health-assistant.html"
+      "sentiment": 0.827,
+      "label": "Bullish",
+      "url": "https://english.gossiplankanews.com/2026/12/24-million-worth-of-gold-jewelry.html"
     },
     {
-      "title": "5 men claim trial over RM15mil Seremban gold shop gang robbery",
-      "source": "Free Malaysia Today",
-      "sentiment": -0.735,
-      "label": "Bearish",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/5-men-claim-trial-over-rm15mil-seremban-gold-shop-gang-robbery"
+      "title": "Gold and silver prices increase in domestic market",
+      "source": "Khabarhub.com",
+      "sentiment": 0.791,
+      "label": "Bullish",
+      "url": "https://english.khabarhub.com/2026/25/580922/"
     },
     {
-      "title": "Gabriel Iglesias Lone Star Fluffy 2026 1080p WEB H264-CUPCAKES",
-      "source": "Rlsbb.cc",
-      "sentiment": -0.402,
+      "title": "Cinebuzz 4x Off Peak eGold Class Vouchers $27.5 Each ($110) @ Event Cinemas (Excludes VIC, TAS, ACT)",
+      "source": "Ozbargain.com.au",
+      "sentiment": 0.612,
+      "label": "Bullish",
+      "url": "https://www.ozbargain.com.au/node/990403"
+    },
+    {
+      "title": "Arrived on a stolen motorcycle and snatched the nurse's gold chain",
+      "source": "Gossiplankanews.com",
+      "sentiment": -0.494,
       "label": "Bearish",
-      "url": "https://post.rlsbb.cc/gabriel-iglesias-lone-star-fluffy-2026-1080p-web-h264-cupcakes/"
+      "url": "https://english.gossiplankanews.com/2026/12/arrived-on-stolen-motorcycle-and.html"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-25T09:18:04.729196",
-  "date": "2026-12-25"
+  "fetched_at": "2026-12-26T08:53:01.936619",
+  "date": "2026-12-26"
 }
