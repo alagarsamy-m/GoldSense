@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-26T08:53:06.774795Z",
-  "prediction_date": "2026-12-27",
-  "target_date": "2026-12-27",
+  "generated_at": "2026-12-27T09:08:06.864913Z",
+  "prediction_date": "2026-12-28",
+  "target_date": "2026-12-28",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
-  "market_closed": true,
+  "market_closed": false,
   "last_data_date": "2026-12-24",
-  "last_actual_usd": 3646.7,
-  "reference_live_usd": 3646.7,
-  "reference_as_of": "2026-12-26T08:53:08.153988Z",
+  "last_actual_usd": 3651.5,
+  "reference_live_usd": 3651.5,
+  "reference_as_of": "2026-12-27T09:08:08.704410Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3646.7,
+  "tomorrow_usd": 3654.56,
   "usd_inr_rate": 92.93,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.0,
-  "direction_delta_usd": 0.0,
-  "pct_change": 0.0,
-  "tomorrow_price_24k_per_gram": 11895.69,
-  "tomorrow_price_22k_per_gram": 10904.39,
-  "tomorrow_price_24k_per_10g": 118956.95,
-  "tomorrow_price_22k_per_10g": 109043.87,
+  "direction_delta_pct": 0.084,
+  "direction_delta_usd": 3.06,
+  "pct_change": 0.084,
+  "tomorrow_price_24k_per_gram": 11921.34,
+  "tomorrow_price_22k_per_gram": 10927.9,
+  "tomorrow_price_24k_per_10g": 119213.42,
+  "tomorrow_price_22k_per_10g": 109278.97,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -31,55 +31,65 @@
     "mumbai_premium_pct": 0.0,
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
-  "as_of": "2026-12-26T08:53:08.153988Z",
+  "confidence_interval": {
+    "lower_usd": 3614.29,
+    "upper_usd": 3716.48,
+    "lower_24k_per_gram": 11789.99,
+    "upper_24k_per_gram": 12123.32,
+    "lower_22k_per_gram": 10807.49,
+    "upper_22k_per_gram": 11113.04,
+    "interval_pct": 2.8
+  },
+  "direction_confidence": 57.3,
+  "as_of": "2026-12-27T09:08:08.704410Z",
   "source": "model_forecast",
-  "market_status": "market_closed",
+  "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.0043,
-    "label": "Neutral",
-    "confidence": "high",
+    "score": 0.248,
+    "label": "Bullish",
+    "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 13,
+    "article_count": 9,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Add Trump's gold card program to the list of his embarrassing flops this year as it falls just $50 trillion short of its $50 trillion aim [Followup]",
-        "source": "Fark.com",
-        "sentiment": -0.84,
-        "label": "Bearish",
-        "url": "https://www.fark.com/comments/14302850/Add-Trumps-gold-card-program-to-list-of-his-embarrassing-flops-this-year-as-it-falls-just-$50-trillion-short-of-its-$50-trillion-aim"
-      },
-      {
-        "title": "2.4 million worth of gold jewelry missing of pilgrims who came on Kataragama pilgrimage - Kept in a single bag for extra safety",
-        "source": "Gossiplankanews.com",
-        "sentiment": 0.827,
-        "label": "Bullish",
-        "url": "https://english.gossiplankanews.com/2026/12/24-million-worth-of-gold-jewelry.html"
-      },
-      {
-        "title": "Gold and silver prices increase in domestic market",
-        "source": "Khabarhub.com",
-        "sentiment": 0.791,
-        "label": "Bullish",
-        "url": "https://english.khabarhub.com/2026/25/580922/"
-      },
-      {
-        "title": "Cinebuzz 4x Off Peak eGold Class Vouchers $27.5 Each ($110) @ Event Cinemas (Excludes VIC, TAS, ACT)",
-        "source": "Ozbargain.com.au",
+        "title": "Gold rate today Noida, Greater Noida: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
+        "source": "Livemint",
         "sentiment": 0.612,
         "label": "Bullish",
-        "url": "https://www.ozbargain.com.au/node/990403"
+        "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-24-carat-22-carat-18-carat-14-carat-per-10-grams-11798264901648.html"
       },
       {
-        "title": "Arrived on a stolen motorcycle and snatched the nurse's gold chain",
-        "source": "Gossiplankanews.com",
-        "sentiment": -0.494,
+        "title": "Analysts see 2027 rebound as gold heads for worst year since 2013",
+        "source": "Hurriyet Daily News",
+        "sentiment": -0.649,
         "label": "Bearish",
-        "url": "https://english.gossiplankanews.com/2026/12/arrived-on-stolen-motorcycle-and.html"
+        "url": "https://www.hurriyetdailynews.com/analysts-see-2027-rebound-as-gold-heads-for-worst-year-since-2013-231033"
+      },
+      {
+        "title": "What size tank does a gold Chinese algae eater need?",
+        "source": "Lifesciencesworld.com",
+        "sentiment": 0.526,
+        "label": "Bullish",
+        "url": "https://www.lifesciencesworld.com/what-size-tank-does-a-gold-chinese-algae-eater-need/"
+      },
+      {
+        "title": "Olivia Wilde\u2019s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her \u2018House\u2019\u00a0Days",
+        "source": "WWD",
+        "sentiment": 0.505,
+        "label": "Bullish",
+        "url": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/"
+      },
+      {
+        "title": "From stethoscope to track - English's long road to Gold",
+        "source": "RTE",
+        "sentiment": 0.494,
+        "label": "Bullish",
+        "url": "https://www.rte.ie/news/2026-in-review/2026/1226/1604023-mark-english-runner-athlete/"
       }
     ],
-    "fetched_at": "2026-12-26T08:53:01.936619"
+    "fetched_at": "2026-12-27T09:07:58.926441"
   },
   "model_info": {
     "trained_at": "2026-12-21T06:39:02.910056Z",
