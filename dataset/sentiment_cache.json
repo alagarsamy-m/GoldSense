@@ -1,46 +1,46 @@
 {
-  "score": 0.248,
+  "score": 0.3583,
   "label": "Bullish",
   "confidence": "medium",
   "article_count": 9,
   "top_headlines": [
     {
-      "title": "Gold rate today Noida, Greater Noida: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
-      "source": "Livemint",
-      "sentiment": 0.612,
+      "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
+      "source": "Biztoc.com",
+      "sentiment": 0.937,
       "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-24-carat-22-carat-18-carat-14-carat-per-10-grams-11798264901648.html"
+      "url": "https://biztoc.com/x/fd54409a5dc53c3d"
     },
     {
-      "title": "Analysts see 2027 rebound as gold heads for worst year since 2013",
-      "source": "Hurriyet Daily News",
-      "sentiment": -0.649,
-      "label": "Bearish",
-      "url": "https://www.hurriyetdailynews.com/analysts-see-2027-rebound-as-gold-heads-for-worst-year-since-2013-231033"
+      "title": "Dyson - Refurbished Excellent - Airwrap i.d.\u2122 Multi-Styler (3 Attachments) - Ceramic Pink/Rose Gold $199.99",
+      "source": "Slickdeals.net",
+      "sentiment": 0.931,
+      "label": "Bullish",
+      "url": "https://slickdeals.net/f/20593788-dyson-refurbished-excellent-airwrap-i-d-multi-styler-3-attachments-ceramic-pink-rose-gold-199-99"
     },
     {
-      "title": "What size tank does a gold Chinese algae eater need?",
-      "source": "Lifesciencesworld.com",
-      "sentiment": 0.526,
+      "title": "Kingdom Hearts IV Will Go \u2018Gold Master\u2019 in 2027, Co-Director Tai Yasue Says",
+      "source": "The Escapist",
+      "sentiment": 0.637,
       "label": "Bullish",
-      "url": "https://www.lifesciencesworld.com/what-size-tank-does-a-gold-chinese-algae-eater-need/"
+      "url": "https://www.escapistmagazine.com/kingdom-hearts-iv-will-go-gold-master-in-2027-co-director-tai-yasue-says/"
     },
     {
-      "title": "Olivia Wilde\u2019s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her \u2018House\u2019\u00a0Days",
-      "source": "WWD",
-      "sentiment": 0.505,
+      "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+      "source": "BusinessLine",
+      "sentiment": 0.599,
       "label": "Bullish",
-      "url": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/"
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
     },
     {
-      "title": "From stethoscope to track - English's long road to Gold",
-      "source": "RTE",
-      "sentiment": 0.494,
+      "title": "From 'raining gold coins' to Blue Peter - man relives finding treasure as a boy",
+      "source": "BBC News",
+      "sentiment": 0.296,
       "label": "Bullish",
-      "url": "https://www.rte.ie/news/2026-in-review/2026/1226/1604023-mark-english-runner-athlete/"
+      "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-27T09:07:58.926441",
-  "date": "2026-12-27"
+  "fetched_at": "2026-12-28T07:35:05.921947",
+  "date": "2026-12-28"
 }
