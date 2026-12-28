@@ -1,15 +1,15 @@
 {
-  "score": 0.3583,
+  "score": 0.391,
   "label": "Bullish",
   "confidence": "medium",
   "article_count": 9,
   "top_headlines": [
     {
-      "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
-      "source": "Biztoc.com",
-      "sentiment": 0.937,
+      "title": "Gold and silver prices remain unchanged in Nepali market",
+      "source": "Khabarhub.com",
+      "sentiment": 0.572,
       "label": "Bullish",
-      "url": "https://biztoc.com/x/fd54409a5dc53c3d"
+      "url": "https://english.khabarhub.com/2026/27/581171/"
     },
     {
       "title": "Dyson - Refurbished Excellent - Airwrap i.d.\u2122 Multi-Styler (3 Attachments) - Ceramic Pink/Rose Gold $199.99",
@@ -17,6 +17,13 @@
       "sentiment": 0.931,
       "label": "Bullish",
       "url": "https://slickdeals.net/f/20593788-dyson-refurbished-excellent-airwrap-i-d-multi-styler-3-attachments-ceramic-pink-rose-gold-199-99"
+    },
+    {
+      "title": "Nike Men's LeBron TR 1 Workout Shoes (Phantom / Light Orewood Brown / Metallic Gold / Camo Green) $55.97",
+      "source": "Slickdeals.net",
+      "sentiment": 0.832,
+      "label": "Bullish",
+      "url": "https://slickdeals.net/f/20594226-nike-men-s-lebron-tr-1-workout-shoes-phantom-light-orewood-brown-metallic-gold-camo-green-55-97"
     },
     {
       "title": "Kingdom Hearts IV Will Go \u2018Gold Master\u2019 in 2027, Co-Director Tai Yasue Says",
@@ -31,16 +38,9 @@
       "sentiment": 0.599,
       "label": "Bullish",
       "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
-    },
-    {
-      "title": "From 'raining gold coins' to Blue Peter - man relives finding treasure as a boy",
-      "source": "BBC News",
-      "sentiment": 0.296,
-      "label": "Bullish",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-28T07:35:05.921947",
+  "fetched_at": "2026-12-28T10:04:37.522301",
   "date": "2026-12-28"
 }

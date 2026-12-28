@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:36:10.729069Z",
+  "generated_at": "2026-12-28T10:04:45.567564Z",
   "prediction_date": "2026-12-29",
   "target_date": "2026-12-29",
   "target_type": "calendar_close",
@@ -7,23 +7,23 @@
   "market_closed": false,
   "last_data_date": "2026-12-28",
   "last_actual_usd": 3614.8,
-  "reference_live_usd": 3612.4,
-  "reference_as_of": "2026-12-28T07:36:12.302167Z",
+  "reference_live_usd": 3617.4,
+  "reference_as_of": "2026-12-28T10:04:47.286712Z",
   "reference_source": "yfinance",
   "reference_market_status": "live",
   "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3613.9,
-  "usd_inr_rate": 93.3825,
+  "tomorrow_usd": 3618.9,
+  "usd_inr_rate": 93.49,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.042,
+  "direction_delta_pct": 0.041,
   "direction_delta_usd": 1.5,
-  "pct_change": 0.042,
-  "tomorrow_price_24k_per_gram": 11846.11,
-  "tomorrow_price_22k_per_gram": 10858.93,
-  "tomorrow_price_24k_per_10g": 118461.1,
-  "tomorrow_price_22k_per_10g": 108589.34,
+  "pct_change": 0.041,
+  "tomorrow_price_24k_per_gram": 11876.16,
+  "tomorrow_price_22k_per_gram": 10886.48,
+  "tomorrow_price_24k_per_10g": 118761.62,
+  "tomorrow_price_22k_per_10g": 108864.82,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,21 +32,21 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3570.04,
-    "upper_usd": 3670.1,
-    "lower_24k_per_gram": 11702.33,
-    "upper_24k_per_gram": 12030.31,
-    "lower_22k_per_gram": 10727.13,
-    "upper_22k_per_gram": 11027.79,
-    "interval_pct": 2.77
+    "lower_usd": 3574.94,
+    "upper_usd": 3674.78,
+    "lower_24k_per_gram": 11731.87,
+    "upper_24k_per_gram": 12059.52,
+    "lower_22k_per_gram": 10754.21,
+    "upper_22k_per_gram": 11054.56,
+    "interval_pct": 2.76
   },
   "direction_confidence": 59.1,
-  "as_of": "2026-12-28T07:36:12.302167Z",
+  "as_of": "2026-12-28T10:04:47.286712Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.3583,
+    "score": 0.391,
     "label": "Bullish",
     "confidence": "medium",
     "signal": "Neutral",
@@ -54,11 +54,11 @@
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
-        "source": "Biztoc.com",
-        "sentiment": 0.937,
+        "title": "Gold and silver prices remain unchanged in Nepali market",
+        "source": "Khabarhub.com",
+        "sentiment": 0.572,
         "label": "Bullish",
-        "url": "https://biztoc.com/x/fd54409a5dc53c3d"
+        "url": "https://english.khabarhub.com/2026/27/581171/"
       },
       {
         "title": "Dyson - Refurbished Excellent - Airwrap i.d.\u2122 Multi-Styler (3 Attachments) - Ceramic Pink/Rose Gold $199.99",
@@ -66,6 +66,13 @@
         "sentiment": 0.931,
         "label": "Bullish",
         "url": "https://slickdeals.net/f/20593788-dyson-refurbished-excellent-airwrap-i-d-multi-styler-3-attachments-ceramic-pink-rose-gold-199-99"
+      },
+      {
+        "title": "Nike Men's LeBron TR 1 Workout Shoes (Phantom / Light Orewood Brown / Metallic Gold / Camo Green) $55.97",
+        "source": "Slickdeals.net",
+        "sentiment": 0.832,
+        "label": "Bullish",
+        "url": "https://slickdeals.net/f/20594226-nike-men-s-lebron-tr-1-workout-shoes-phantom-light-orewood-brown-metallic-gold-camo-green-55-97"
       },
       {
         "title": "Kingdom Hearts IV Will Go \u2018Gold Master\u2019 in 2027, Co-Director Tai Yasue Says",
@@ -80,16 +87,9 @@
         "sentiment": 0.599,
         "label": "Bullish",
         "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
-      },
-      {
-        "title": "From 'raining gold coins' to Blue Peter - man relives finding treasure as a boy",
-        "source": "BBC News",
-        "sentiment": 0.296,
-        "label": "Bullish",
-        "url": "https://www.bbc.co.uk/news/articles/cmy49qxjpd0ko"
       }
     ],
-    "fetched_at": "2026-12-28T07:35:05.921947"
+    "fetched_at": "2026-12-28T10:04:37.522301"
   },
   "model_info": {
     "trained_at": "2026-12-28T07:36:10.260529Z",
