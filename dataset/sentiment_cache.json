@@ -1,46 +1,46 @@
 {
-  "score": 0.391,
+  "score": 0.2912,
   "label": "Bullish",
-  "confidence": "medium",
-  "article_count": 9,
+  "confidence": "high",
+  "article_count": 12,
   "top_headlines": [
     {
-      "title": "Gold and silver prices remain unchanged in Nepali market",
-      "source": "Khabarhub.com",
+      "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
+      "source": "Livemint",
+      "sentiment": 0.758,
+      "label": "Bullish",
+      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html"
+    },
+    {
+      "title": "Meet Archisman Nandy: IIT Kharagpur student who scored 100 percentile in JEE Main 2025 and won first prize at International Youth Math Challenge 2026",
+      "source": "The Times of India",
+      "sentiment": 0.971,
+      "label": "Bullish",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms"
+    },
+    {
+      "title": "Kim Hee Ae Transforms Into A Successful Divorc\u00e9e In New Drama \u201cGold Digger\u201d",
+      "source": "soompi",
+      "sentiment": 0.836,
+      "label": "Bullish",
+      "url": "https://www.soompi.com/article/1900747wpp/kim-hee-ae-transforms-into-a-successful-divorcee-in-new-drama-gold-digger"
+    },
+    {
+      "title": "Exploring for Irish oil and gold: Why the '99 club' sounds more fun than it is",
+      "source": "TheJournal.ie",
+      "sentiment": 0.735,
+      "label": "Bullish",
+      "url": "https://www.thejournal.ie/irish-oil-gold-mining-exploration-companies-7267531-Dec2026/"
+    },
+    {
+      "title": "Sight-impaired Paralympian keeps photography in focus",
+      "source": "BBC News",
       "sentiment": 0.572,
       "label": "Bullish",
-      "url": "https://english.khabarhub.com/2026/27/581171/"
-    },
-    {
-      "title": "Dyson - Refurbished Excellent - Airwrap i.d.\u2122 Multi-Styler (3 Attachments) - Ceramic Pink/Rose Gold $199.99",
-      "source": "Slickdeals.net",
-      "sentiment": 0.931,
-      "label": "Bullish",
-      "url": "https://slickdeals.net/f/20593788-dyson-refurbished-excellent-airwrap-i-d-multi-styler-3-attachments-ceramic-pink-rose-gold-199-99"
-    },
-    {
-      "title": "Nike Men's LeBron TR 1 Workout Shoes (Phantom / Light Orewood Brown / Metallic Gold / Camo Green) $55.97",
-      "source": "Slickdeals.net",
-      "sentiment": 0.832,
-      "label": "Bullish",
-      "url": "https://slickdeals.net/f/20594226-nike-men-s-lebron-tr-1-workout-shoes-phantom-light-orewood-brown-metallic-gold-camo-green-55-97"
-    },
-    {
-      "title": "Kingdom Hearts IV Will Go \u2018Gold Master\u2019 in 2027, Co-Director Tai Yasue Says",
-      "source": "The Escapist",
-      "sentiment": 0.637,
-      "label": "Bullish",
-      "url": "https://www.escapistmagazine.com/kingdom-hearts-iv-will-go-gold-master-in-2027-co-director-tai-yasue-says/"
-    },
-    {
-      "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
-      "source": "BusinessLine",
-      "sentiment": 0.599,
-      "label": "Bullish",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
+      "url": "https://www.bbc.com/news/articles/c6x299x09z27o"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-28T10:04:37.522301",
-  "date": "2026-12-28"
+  "fetched_at": "2026-12-29T09:49:36.534569",
+  "date": "2026-12-29"
 }

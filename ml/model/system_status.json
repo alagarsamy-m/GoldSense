@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-28T10:04:45.019028Z",
+  "updated_at": "2026-12-29T09:49:45.598154Z",
   "pipeline": "healthy",
-  "total_predictions_logged": 1725,
-  "public_history_rows": 257,
+  "total_predictions_logged": 1732,
+  "public_history_rows": 258,
   "rolling_metrics": {
     "last_7": {
-      "avg_mape": 0.461,
+      "avg_mape": 0.554,
       "direction_accuracy": 57.1,
       "count": 7
     },
     "last_30": {
-      "avg_mape": 0.859,
+      "avg_mape": 0.815,
       "direction_accuracy": 33.3,
       "count": 30
     }
   },
   "horizon_metrics": {
     "D1": {
-      "avg_mape": 0.859,
+      "avg_mape": 0.815,
       "direction_accuracy": 33.3,
       "count": 30
     },
     "D2": {
-      "avg_mape": 1.297,
-      "direction_accuracy": 36.7,
+      "avg_mape": 1.272,
+      "direction_accuracy": 33.3,
       "count": 30
     },
     "D3": {
-      "avg_mape": 1.497,
-      "direction_accuracy": 36.7,
+      "avg_mape": 1.322,
+      "direction_accuracy": 33.3,
       "count": 30
     },
     "D4": {
-      "avg_mape": 1.855,
-      "direction_accuracy": 30.0,
+      "avg_mape": 1.661,
+      "direction_accuracy": 26.7,
       "count": 30
     },
     "D5": {
-      "avg_mape": 2.25,
-      "direction_accuracy": 30.0,
+      "avg_mape": 1.927,
+      "direction_accuracy": 26.7,
       "count": 30
     },
     "D6": {
-      "avg_mape": 2.657,
-      "direction_accuracy": 36.7,
+      "avg_mape": 2.33,
+      "direction_accuracy": 33.3,
       "count": 30
     },
     "D7": {
-      "avg_mape": 2.989,
-      "direction_accuracy": 40.0,
+      "avg_mape": 2.682,
+      "direction_accuracy": 36.7,
       "count": 30
     }
   },
   "drift": {
     "drift_detected": false,
     "message": "Model within D1 thresholds",
-    "avg_mape": 0.461,
+    "avg_mape": 0.554,
     "dir_accuracy": 57.1,
     "window": 7,
     "retrain_recommended": false
@@ -63,97 +63,97 @@
   "insights": [
     {
       "type": "weekly_horizon",
-      "message": "Best recent horizon D1 at 0.86% MAPE; worst D7 at 2.99% MAPE.",
+      "message": "Best recent horizon D1 at 0.81% MAPE; worst D7 at 2.68% MAPE.",
       "action": "Keep public copy focused on realized daily logs while retaining horizon analytics internally."
     }
   ],
-  "pending_batches": 17,
+  "pending_batches": 18,
   "next_prediction": {
-    "generated_at": "2026-12-28T10:04:44.990313",
-    "generated_on": "2026-12-28",
-    "base_verified_date": "2026-12-28",
+    "generated_at": "2026-12-29T09:49:45.569954",
+    "generated_on": "2026-12-29",
+    "base_verified_date": "2026-12-29",
     "calendar_horizons": [
       {
         "horizon": "D1",
-        "target_date": "2026-12-29",
-        "usd": 3618.9,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11876.16,
-        "price_22k_per_gram": 10886.48,
-        "price_24k_per_10g": 118761.62,
-        "price_22k_per_10g": 108864.82,
+        "target_date": "2026-12-30",
+        "usd": 3624.31,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11902.16,
+        "price_22k_per_gram": 10910.31,
+        "price_24k_per_10g": 119021.6,
+        "price_22k_per_10g": 109103.13,
         "trend": "stable",
         "market_status": "forecast"
       },
       {
         "horizon": "D2",
-        "target_date": "2026-12-30",
-        "usd": 3620.41,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11881.1,
-        "price_22k_per_gram": 10891.01,
-        "price_24k_per_10g": 118811.01,
-        "price_22k_per_10g": 108910.1,
+        "target_date": "2026-12-31",
+        "usd": 3625.81,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11907.11,
+        "price_22k_per_gram": 10914.85,
+        "price_24k_per_10g": 119071.1,
+        "price_22k_per_10g": 109148.51,
         "trend": "stable",
         "market_status": "forecast"
       },
       {
         "horizon": "D3",
-        "target_date": "2026-12-31",
-        "usd": 3621.92,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11886.04,
-        "price_22k_per_gram": 10895.54,
-        "price_24k_per_10g": 118860.43,
-        "price_22k_per_10g": 108955.39,
+        "target_date": "2027-01-01",
+        "usd": 3627.32,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11912.06,
+        "price_22k_per_gram": 10919.39,
+        "price_24k_per_10g": 119120.62,
+        "price_22k_per_10g": 109193.9,
         "trend": "stable",
         "market_status": "forecast"
       },
       {
         "horizon": "D4",
-        "target_date": "2027-01-01",
-        "usd": 3623.42,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11890.99,
-        "price_22k_per_gram": 10900.07,
-        "price_24k_per_10g": 118909.86,
-        "price_22k_per_10g": 109000.71,
+        "target_date": "2027-01-02",
+        "usd": 3627.32,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11912.06,
+        "price_22k_per_gram": 10919.39,
+        "price_24k_per_10g": 119120.62,
+        "price_22k_per_10g": 109193.9,
         "trend": "stable",
-        "market_status": "forecast"
+        "market_status": "market_closed"
       },
       {
         "horizon": "D5",
-        "target_date": "2027-01-02",
-        "usd": 3623.42,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11890.99,
-        "price_22k_per_gram": 10900.07,
-        "price_24k_per_10g": 118909.86,
-        "price_22k_per_10g": 109000.71,
+        "target_date": "2027-01-03",
+        "usd": 3627.32,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11912.06,
+        "price_22k_per_gram": 10919.39,
+        "price_24k_per_10g": 119120.62,
+        "price_22k_per_10g": 109193.9,
         "trend": "stable",
         "market_status": "market_closed"
       },
       {
         "horizon": "D6",
-        "target_date": "2027-01-03",
-        "usd": 3623.42,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11890.99,
-        "price_22k_per_gram": 10900.07,
-        "price_24k_per_10g": 118909.86,
-        "price_22k_per_10g": 109000.71,
+        "target_date": "2027-01-04",
+        "usd": 3628.83,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11917.02,
+        "price_22k_per_gram": 10923.93,
+        "price_24k_per_10g": 119170.17,
+        "price_22k_per_10g": 109239.32,
         "trend": "stable",
-        "market_status": "market_closed"
+        "market_status": "forecast"
       },
       {
         "horizon": "D7",
-        "target_date": "2027-01-04",
-        "usd": 3624.93,
-        "usd_inr": 93.49,
-        "price_24k_per_gram": 11895.93,
-        "price_22k_per_gram": 10904.6,
-        "price_24k_per_10g": 118959.32,
-        "price_22k_per_10g": 109046.04,
+        "target_date": "2027-01-05",
+        "usd": 3630.34,
+        "usd_inr": 93.555,
+        "price_24k_per_gram": 11921.97,
+        "price_22k_per_gram": 10928.48,
+        "price_24k_per_10g": 119219.73,
+        "price_22k_per_10g": 109284.75,
         "trend": "stable",
         "market_status": "forecast"
       }
