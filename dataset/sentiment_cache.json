@@ -1,46 +1,46 @@
 {
-  "score": 0.2912,
+  "score": 0.1058,
   "label": "Bullish",
   "confidence": "high",
-  "article_count": 12,
+  "article_count": 11,
   "top_headlines": [
     {
-      "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
-      "source": "Livemint",
-      "sentiment": 0.758,
-      "label": "Bullish",
-      "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html"
+      "title": "Cops arrest 5 more individuals over gold investment scam",
+      "source": "Free Malaysia Today",
+      "sentiment": -0.802,
+      "label": "Bearish",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cops-arrest-5-more-individuals-over-gold-investment-scam"
     },
     {
-      "title": "Meet Archisman Nandy: IIT Kharagpur student who scored 100 percentile in JEE Main 2025 and won first prize at International Youth Math Challenge 2026",
-      "source": "The Times of India",
-      "sentiment": 0.971,
-      "label": "Bullish",
-      "url": "https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms"
+      "title": "Sensex sinks 509 points as selling deepens",
+      "source": "BusinessLine",
+      "sentiment": -0.718,
+      "label": "Bearish",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece"
     },
     {
-      "title": "Kim Hee Ae Transforms Into A Successful Divorc\u00e9e In New Drama \u201cGold Digger\u201d",
-      "source": "soompi",
-      "sentiment": 0.836,
+      "title": "Mutual funds, stocks, gold: Getting the balance right in a portfolio",
+      "source": "Business Standard",
+      "sentiment": 0.706,
       "label": "Bullish",
-      "url": "https://www.soompi.com/article/1900747wpp/kim-hee-ae-transforms-into-a-successful-divorcee-in-new-drama-gold-digger"
+      "url": "https://www.business-standard.com/finance/personal-finance/mutual-funds-stocks-gold-getting-the-balance-right-in-a-portfolio-126122900482_1.html"
     },
     {
-      "title": "Exploring for Irish oil and gold: Why the '99 club' sounds more fun than it is",
-      "source": "TheJournal.ie",
-      "sentiment": 0.735,
+      "title": "Davido, Adekunle Gold, others lead top 12 Nigerian events in 2026",
+      "source": "The Punch",
+      "sentiment": 0.7,
       "label": "Bullish",
-      "url": "https://www.thejournal.ie/irish-oil-gold-mining-exploration-companies-7267531-Dec2026/"
+      "url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/"
     },
     {
-      "title": "Sight-impaired Paralympian keeps photography in focus",
-      "source": "BBC News",
-      "sentiment": 0.572,
+      "title": "2027 WJC Road to Gold: Czechia Looks Ready to End Its Drought",
+      "source": "Sportsnaut",
+      "sentiment": 0.66,
       "label": "Bullish",
-      "url": "https://www.bbc.com/news/articles/c6x299x09z27o"
+      "url": "https://sportsnaut.com/nhl/2027-wjc-road-to-gold-czechia-gold-medal"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-29T09:49:36.534569",
-  "date": "2026-12-29"
+  "fetched_at": "2026-12-30T09:41:02.035431",
+  "date": "2026-12-30"
 }

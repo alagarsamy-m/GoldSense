@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T09:49:46.192348Z",
-  "prediction_date": "2026-12-30",
-  "target_date": "2026-12-30",
+  "generated_at": "2026-12-30T09:41:11.452956Z",
+  "prediction_date": "2026-12-31",
+  "target_date": "2026-12-31",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": false,
   "last_data_date": "2026-12-29",
   "last_actual_usd": 3623.0,
-  "reference_live_usd": 3622.8,
-  "reference_as_of": "2026-12-29T09:49:48.081036Z",
-  "reference_source": "yfinance",
-  "reference_market_status": "live",
-  "reference_is_live": true,
+  "reference_live_usd": 3623.0,
+  "reference_as_of": "2026-12-30T09:41:13.563203Z",
+  "reference_source": "dataset_close",
+  "reference_market_status": "delayed",
+  "reference_is_live": false,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3624.31,
+  "tomorrow_usd": 3626.01,
   "usd_inr_rate": 93.555,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.042,
-  "direction_delta_usd": 1.51,
-  "pct_change": 0.042,
-  "tomorrow_price_24k_per_gram": 11902.16,
-  "tomorrow_price_22k_per_gram": 10910.31,
-  "tomorrow_price_24k_per_10g": 119021.6,
-  "tomorrow_price_22k_per_10g": 109103.13,
+  "direction_delta_pct": 0.083,
+  "direction_delta_usd": 3.01,
+  "pct_change": 0.083,
+  "tomorrow_price_24k_per_gram": 11907.77,
+  "tomorrow_price_22k_per_gram": 10915.45,
+  "tomorrow_price_24k_per_10g": 119077.67,
+  "tomorrow_price_22k_per_10g": 109154.53,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,64 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3582.14,
-    "upper_usd": 3679.62,
-    "lower_24k_per_gram": 11763.67,
-    "upper_24k_per_gram": 12083.82,
-    "lower_22k_per_gram": 10783.37,
-    "upper_22k_per_gram": 11076.84,
-    "interval_pct": 2.69
+    "lower_usd": 3587.1,
+    "upper_usd": 3695.67,
+    "lower_24k_per_gram": 11779.98,
+    "upper_24k_per_gram": 12136.52,
+    "lower_22k_per_gram": 10798.32,
+    "upper_22k_per_gram": 11125.14,
+    "interval_pct": 2.99
   },
-  "direction_confidence": 56.8,
-  "as_of": "2026-12-29T09:49:48.081036Z",
+  "direction_confidence": 56.7,
+  "as_of": "2026-12-30T09:41:13.563203Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.2912,
+    "score": 0.1058,
     "label": "Bullish",
     "confidence": "high",
     "signal": "Neutral",
-    "article_count": 12,
+    "article_count": 11,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Gold rate today Noida, Greater Noida 28 December: 24 carat, 22 carat, 18 carat per 10 grams",
-        "source": "Livemint",
-        "sentiment": 0.758,
-        "label": "Bullish",
-        "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-28-december-24-carat-22-carat-18-carat-per-10-grams-11798443181496.html"
+        "title": "Cops arrest 5 more individuals over gold investment scam",
+        "source": "Free Malaysia Today",
+        "sentiment": -0.802,
+        "label": "Bearish",
+        "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cops-arrest-5-more-individuals-over-gold-investment-scam"
       },
       {
-        "title": "Meet Archisman Nandy: IIT Kharagpur student who scored 100 percentile in JEE Main 2025 and won first prize at International Youth Math Challenge 2026",
-        "source": "The Times of India",
-        "sentiment": 0.971,
-        "label": "Bullish",
-        "url": "https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms"
+        "title": "Sensex sinks 509 points as selling deepens",
+        "source": "BusinessLine",
+        "sentiment": -0.718,
+        "label": "Bearish",
+        "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece"
       },
       {
-        "title": "Kim Hee Ae Transforms Into A Successful Divorc\u00e9e In New Drama \u201cGold Digger\u201d",
-        "source": "soompi",
-        "sentiment": 0.836,
+        "title": "Mutual funds, stocks, gold: Getting the balance right in a portfolio",
+        "source": "Business Standard",
+        "sentiment": 0.706,
         "label": "Bullish",
-        "url": "https://www.soompi.com/article/1900747wpp/kim-hee-ae-transforms-into-a-successful-divorcee-in-new-drama-gold-digger"
+        "url": "https://www.business-standard.com/finance/personal-finance/mutual-funds-stocks-gold-getting-the-balance-right-in-a-portfolio-126122900482_1.html"
       },
       {
-        "title": "Exploring for Irish oil and gold: Why the '99 club' sounds more fun than it is",
-        "source": "TheJournal.ie",
-        "sentiment": 0.735,
+        "title": "Davido, Adekunle Gold, others lead top 12 Nigerian events in 2026",
+        "source": "The Punch",
+        "sentiment": 0.7,
         "label": "Bullish",
-        "url": "https://www.thejournal.ie/irish-oil-gold-mining-exploration-companies-7267531-Dec2026/"
+        "url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/"
       },
       {
-        "title": "Sight-impaired Paralympian keeps photography in focus",
-        "source": "BBC News",
-        "sentiment": 0.572,
+        "title": "2027 WJC Road to Gold: Czechia Looks Ready to End Its Drought",
+        "source": "Sportsnaut",
+        "sentiment": 0.66,
         "label": "Bullish",
-        "url": "https://www.bbc.com/news/articles/c6x299x09z27o"
+        "url": "https://sportsnaut.com/nhl/2027-wjc-road-to-gold-czechia-gold-medal"
       }
     ],
-    "fetched_at": "2026-12-29T09:49:36.534569"
+    "fetched_at": "2026-12-30T09:41:02.035431"
   },
   "model_info": {
     "trained_at": "2026-12-28T07:36:10.260529Z",
