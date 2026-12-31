@@ -1,46 +1,46 @@
 {
-  "score": 0.1058,
+  "score": 0.2067,
   "label": "Bullish",
-  "confidence": "high",
-  "article_count": 11,
+  "confidence": "medium",
+  "article_count": 8,
   "top_headlines": [
     {
-      "title": "Cops arrest 5 more individuals over gold investment scam",
-      "source": "Free Malaysia Today",
-      "sentiment": -0.802,
-      "label": "Bearish",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cops-arrest-5-more-individuals-over-gold-investment-scam"
-    },
-    {
-      "title": "Sensex sinks 509 points as selling deepens",
+      "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
       "source": "BusinessLine",
-      "sentiment": -0.718,
+      "sentiment": 0.612,
+      "label": "Bullish",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece"
+    },
+    {
+      "title": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
+      "source": "Biztoc.com",
+      "sentiment": 0.572,
+      "label": "Bullish",
+      "url": "https://biztoc.com/x/5170312798fafec3"
+    },
+    {
+      "title": "Kalutara guide arrested for allegedly defrauding tourist of gold necklace worth 1.1 million and cash",
+      "source": "Gossiplankanews.com",
+      "sentiment": -0.527,
       "label": "Bearish",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece"
+      "url": "https://english.gossiplankanews.com/2026/12/kalutara-guide-arrested-for-allegedly.html"
     },
     {
-      "title": "Mutual funds, stocks, gold: Getting the balance right in a portfolio",
-      "source": "Business Standard",
-      "sentiment": 0.706,
+      "title": "Police chief says big budget ask isn't for 'gold-plated' or 'Cadillac' spending",
+      "source": "CBC News",
+      "sentiment": 0.402,
       "label": "Bullish",
-      "url": "https://www.business-standard.com/finance/personal-finance/mutual-funds-stocks-gold-getting-the-balance-right-in-a-portfolio-126122900482_1.html"
+      "url": "https://www.cbc.ca/news/canada/ottawa/police-chief-says-big-budget-ask-isn-t-for-gold-plated-or-cadillac-spending-9.7474404"
     },
     {
-      "title": "Davido, Adekunle Gold, others lead top 12 Nigerian events in 2026",
-      "source": "The Punch",
-      "sentiment": 0.7,
+      "title": "Citizen Terra Force Chronographs Offer Three Looks and One Light-Powered Movement",
+      "source": "The Gadgeteer",
+      "sentiment": 0.296,
       "label": "Bullish",
-      "url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/"
-    },
-    {
-      "title": "2027 WJC Road to Gold: Czechia Looks Ready to End Its Drought",
-      "source": "Sportsnaut",
-      "sentiment": 0.66,
-      "label": "Bullish",
-      "url": "https://sportsnaut.com/nhl/2027-wjc-road-to-gold-czechia-gold-medal"
+      "url": "https://the-gadgeteer.com/2026/12/30/citizen-terra-force-chronographs-three-looks/"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-30T09:41:02.035431",
-  "date": "2026-12-30"
+  "fetched_at": "2026-12-31T09:41:52.355510",
+  "date": "2026-12-31"
 }

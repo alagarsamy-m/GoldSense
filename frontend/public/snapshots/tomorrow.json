@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T09:41:11.452956Z",
-  "prediction_date": "2026-12-31",
-  "target_date": "2026-12-31",
+  "generated_at": "2026-12-31T09:42:01.204236Z",
+  "prediction_date": "2027-01-01",
+  "target_date": "2027-01-01",
   "target_type": "calendar_close",
   "reference_mode": "live_last",
   "market_closed": false,
   "last_data_date": "2026-12-29",
   "last_actual_usd": 3623.0,
-  "reference_live_usd": 3623.0,
-  "reference_as_of": "2026-12-30T09:41:13.563203Z",
-  "reference_source": "dataset_close",
-  "reference_market_status": "delayed",
-  "reference_is_live": false,
+  "reference_live_usd": 3575.3,
+  "reference_as_of": "2026-12-31T09:42:02.811816Z",
+  "reference_source": "yfinance",
+  "reference_market_status": "live",
+  "reference_is_live": true,
   "today_quote_note": "Direction compares tomorrow's estimated close against today's live last price.",
-  "tomorrow_usd": 3626.01,
-  "usd_inr_rate": 93.555,
+  "tomorrow_usd": 3579.76,
+  "usd_inr_rate": 93.5,
   "trend": "stable",
   "direction_vs_today": "stable",
-  "direction_delta_pct": 0.083,
-  "direction_delta_usd": 3.01,
-  "pct_change": 0.083,
-  "tomorrow_price_24k_per_gram": 11907.77,
-  "tomorrow_price_22k_per_gram": 10915.45,
-  "tomorrow_price_24k_per_10g": 119077.67,
-  "tomorrow_price_22k_per_10g": 109154.53,
+  "direction_delta_pct": 0.125,
+  "direction_delta_usd": 4.46,
+  "pct_change": 0.125,
+  "tomorrow_price_24k_per_gram": 11748.97,
+  "tomorrow_price_22k_per_gram": 10769.89,
+  "tomorrow_price_24k_per_10g": 117489.67,
+  "tomorrow_price_22k_per_10g": 107698.87,
   "tomorrow_pricing_formula": {
     "base_formula": "(USD_per_oz * USDINR) / 31.1035",
     "customs_duty_pct": 6.0,
@@ -32,64 +32,64 @@
     "notes": "Mumbai spot is modelled from international gold, FX, duty, GST, and a configurable city premium."
   },
   "confidence_interval": {
-    "lower_usd": 3587.1,
-    "upper_usd": 3695.67,
-    "lower_24k_per_gram": 11779.98,
-    "upper_24k_per_gram": 12136.52,
-    "lower_22k_per_gram": 10798.32,
-    "upper_22k_per_gram": 11125.14,
-    "interval_pct": 2.99
+    "lower_usd": 3532.12,
+    "upper_usd": 3649.32,
+    "lower_24k_per_gram": 11592.6,
+    "upper_24k_per_gram": 11977.24,
+    "lower_22k_per_gram": 10626.55,
+    "upper_22k_per_gram": 10979.14,
+    "interval_pct": 3.27
   },
-  "direction_confidence": 56.7,
-  "as_of": "2026-12-30T09:41:13.563203Z",
+  "direction_confidence": 57.1,
+  "as_of": "2026-12-31T09:42:02.811816Z",
   "source": "model_forecast",
   "market_status": "forecast",
   "is_live": false,
   "sentiment": {
-    "score": 0.1058,
+    "score": 0.2067,
     "label": "Bullish",
-    "confidence": "high",
+    "confidence": "medium",
     "signal": "Neutral",
-    "article_count": 11,
+    "article_count": 8,
     "source": "newsapi",
     "top_headlines": [
       {
-        "title": "Cops arrest 5 more individuals over gold investment scam",
-        "source": "Free Malaysia Today",
-        "sentiment": -0.802,
-        "label": "Bearish",
-        "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cops-arrest-5-more-individuals-over-gold-investment-scam"
-      },
-      {
-        "title": "Sensex sinks 509 points as selling deepens",
+        "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
         "source": "BusinessLine",
-        "sentiment": -0.718,
+        "sentiment": 0.612,
+        "label": "Bullish",
+        "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece"
+      },
+      {
+        "title": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
+        "source": "Biztoc.com",
+        "sentiment": 0.572,
+        "label": "Bullish",
+        "url": "https://biztoc.com/x/5170312798fafec3"
+      },
+      {
+        "title": "Kalutara guide arrested for allegedly defrauding tourist of gold necklace worth 1.1 million and cash",
+        "source": "Gossiplankanews.com",
+        "sentiment": -0.527,
         "label": "Bearish",
-        "url": "https://www.thehindubusinessline.com/markets/sensex-sinks-509-points-as-selling-deepens/article71867865.ece"
+        "url": "https://english.gossiplankanews.com/2026/12/kalutara-guide-arrested-for-allegedly.html"
       },
       {
-        "title": "Mutual funds, stocks, gold: Getting the balance right in a portfolio",
-        "source": "Business Standard",
-        "sentiment": 0.706,
+        "title": "Police chief says big budget ask isn't for 'gold-plated' or 'Cadillac' spending",
+        "source": "CBC News",
+        "sentiment": 0.402,
         "label": "Bullish",
-        "url": "https://www.business-standard.com/finance/personal-finance/mutual-funds-stocks-gold-getting-the-balance-right-in-a-portfolio-126122900482_1.html"
+        "url": "https://www.cbc.ca/news/canada/ottawa/police-chief-says-big-budget-ask-isn-t-for-gold-plated-or-cadillac-spending-9.7474404"
       },
       {
-        "title": "Davido, Adekunle Gold, others lead top 12 Nigerian events in 2026",
-        "source": "The Punch",
-        "sentiment": 0.7,
+        "title": "Citizen Terra Force Chronographs Offer Three Looks and One Light-Powered Movement",
+        "source": "The Gadgeteer",
+        "sentiment": 0.296,
         "label": "Bullish",
-        "url": "https://punchng.com/davido-adekunle-gold-others-lead-top-12-nigerian-events-in-2026/"
-      },
-      {
-        "title": "2027 WJC Road to Gold: Czechia Looks Ready to End Its Drought",
-        "source": "Sportsnaut",
-        "sentiment": 0.66,
-        "label": "Bullish",
-        "url": "https://sportsnaut.com/nhl/2027-wjc-road-to-gold-czechia-gold-medal"
+        "url": "https://the-gadgeteer.com/2026/12/30/citizen-terra-force-chronographs-three-looks/"
       }
     ],
-    "fetched_at": "2026-12-30T09:41:02.035431"
+    "fetched_at": "2026-12-31T09:41:52.355510"
   },
   "model_info": {
     "trained_at": "2026-12-28T07:36:10.260529Z",
