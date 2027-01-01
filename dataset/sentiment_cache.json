@@ -1,46 +1,46 @@
 {
-  "score": 0.2067,
-  "label": "Bullish",
+  "score": 0.0166,
+  "label": "Neutral",
   "confidence": "medium",
-  "article_count": 8,
+  "article_count": 6,
   "top_headlines": [
     {
-      "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
-      "source": "BusinessLine",
-      "sentiment": 0.612,
-      "label": "Bullish",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece"
-    },
-    {
-      "title": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
-      "source": "Biztoc.com",
-      "sentiment": 0.572,
-      "label": "Bullish",
-      "url": "https://biztoc.com/x/5170312798fafec3"
-    },
-    {
-      "title": "Kalutara guide arrested for allegedly defrauding tourist of gold necklace worth 1.1 million and cash",
-      "source": "Gossiplankanews.com",
-      "sentiment": -0.527,
-      "label": "Bearish",
-      "url": "https://english.gossiplankanews.com/2026/12/kalutara-guide-arrested-for-allegedly.html"
-    },
-    {
-      "title": "Police chief says big budget ask isn't for 'gold-plated' or 'Cadillac' spending",
-      "source": "CBC News",
-      "sentiment": 0.402,
-      "label": "Bullish",
-      "url": "https://www.cbc.ca/news/canada/ottawa/police-chief-says-big-budget-ask-isn-t-for-gold-plated-or-cadillac-spending-9.7474404"
-    },
-    {
-      "title": "Citizen Terra Force Chronographs Offer Three Looks and One Light-Powered Movement",
-      "source": "The Gadgeteer",
+      "title": "Gold-silver passive FoF funds vs separate gold and silver ETFs: Where should you put money in 2027? Check returns, costs",
+      "source": "Livemint",
       "sentiment": 0.296,
       "label": "Bullish",
-      "url": "https://the-gadgeteer.com/2026/12/30/citizen-terra-force-chronographs-three-looks/"
+      "url": "https://www.livemint.com/money/personal-finance/goldsilver-passive-fof-funds-vs-separate-gold-and-silver-etfs-where-should-you-put-money-in-2027-check-returns-costs-11798703267526.html"
+    },
+    {
+      "title": "Oil top gainer among commodities in 2026",
+      "source": "RTE",
+      "sentiment": -0.402,
+      "label": "Bearish",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604385-oil-top-gainer-among-commodities-in-2026/"
+    },
+    {
+      "title": "\u5a46\u5a46\u627f\u8afe\u8ca1\u7522\u5168\u7559\u5979\uff01\u3000\u5ab3\u5a66\u9001\u7d42\u5f8c\u7adf\u906d\u5c0f\u59d1\u62ff\u8d70420\u842c\u5b58\u6b3e",
+      "source": "Yahoo Entertainment",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4762ecfc-2ddd-4bbe-9859-c46398488e5e"
+    },
+    {
+      "title": "Man remanded to aid probe into Sri Semantan gold scheme",
+      "source": "Free Malaysia Today",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/man-remanded-to-aid-probe-into-sri-semantan-gold-scheme"
+    },
+    {
+      "title": "Today\u2019s Gold Rate in India December 31: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+      "source": "BusinessLine",
+      "sentiment": 0.0,
+      "label": "Neutral",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-31-2026/article71875872.ece"
     }
   ],
   "source": "newsapi",
-  "fetched_at": "2026-12-31T09:41:52.355510",
-  "date": "2026-12-31"
+  "fetched_at": "2027-01-01T09:59:22.668943",
+  "date": "2027-01-01"
 }
