@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:59:30.560189Z",
+  "generated_at": "2027-01-02T09:27:39.698664Z",
   "forecast": [
     {
       "date": "2026-12-28",
@@ -264,7 +264,7 @@
   "market_context": {
     "usd_per_oz": 3588.9,
     "usd_inr_rate": 93.55,
-    "as_of": "2027-01-01T09:59:31.358031Z",
+    "as_of": "2027-01-02T09:27:40.875056Z",
     "source": "yfinance",
     "market_status": "live",
     "is_live": true,
